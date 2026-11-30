@@ -63,22 +63,22 @@ export function App() {
 
   if (loading || !sessionData || !driverA || !driverB || !comparison) {
     return (
-      <div className="min-h-screen bg-zinc-950 flex items-center justify-center text-zinc-400">
-        <div className="flex items-center gap-3">
-          <Activity className="w-5 h-5 animate-pulse text-red-500" />
-          <span className="font-medium">Loading telemetry workspace...</span>
+      <div className="min-h-screen bg-[#060e22] flex items-center justify-center text-sky-300">
+        <div className="flex items-center gap-3 bg-slate-900/80 p-4 rounded-2xl border border-sky-500/20 backdrop-blur-xl shadow-2xl">
+          <Activity className="w-5 h-5 animate-pulse text-sky-400" />
+          <span className="font-semibold tracking-wide">Loading race telemetry workspace...</span>
         </div>
       </div>
     )
   }
 
   return (
-    <div className="min-h-screen bg-zinc-950 text-zinc-100 flex flex-col font-sans selection:bg-red-500 selection:text-white">
+    <div className="min-h-screen bg-transparent text-slate-100 flex flex-col font-sans selection:bg-sky-500 selection:text-white">
       {/* Top Glassmorphic Navigation Bar */}
-      <header className="border-b border-white/10 bg-zinc-950/70 backdrop-blur-2xl sticky top-0 z-30 px-4 lg:px-8 py-3.5 shadow-2xl">
+      <header className="border-b border-sky-500/20 bg-slate-950/70 backdrop-blur-2xl sticky top-0 z-30 px-4 lg:px-8 py-3.5 shadow-2xl">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-red-500 to-rose-700 flex items-center justify-center font-black italic tracking-tighter text-white shadow-lg shadow-red-500/30 border border-white/20">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-400 via-blue-600 to-indigo-700 flex items-center justify-center font-black italic tracking-tighter text-white shadow-lg shadow-sky-500/25 border border-white/20">
               AP
             </div>
             <div>
@@ -86,11 +86,11 @@ export function App() {
                 <h1 className="text-xl font-black tracking-tight text-white flex items-center gap-2">
                   ApexPulse
                 </h1>
-                <span className="px-2 py-0.5 text-[10px] font-bold uppercase rounded-md bg-red-500/10 text-red-400 border border-red-500/20">
-                  Telemetry Lab
+                <span className="px-2 py-0.5 text-[10px] font-bold uppercase rounded-md bg-sky-500/10 text-sky-400 border border-sky-500/30">
+                  Telemetry Lab • 2023–Present
                 </span>
               </div>
-              <p className="text-xs text-zinc-400">
+              <p className="text-xs text-slate-400">
                 Formula 1 Post-Session Race Analysis Workspace
               </p>
             </div>
@@ -104,8 +104,8 @@ export function App() {
               onSelectSession={setActiveSessionKey}
             />
 
-            <div className="hidden sm:flex items-center gap-2 bg-zinc-900/60 border border-white/10 px-3 py-1.5 rounded-xl text-xs backdrop-blur-md">
-              <span className="text-zinc-400">{sessionData.metadata.circuitName}</span>
+            <div className="hidden sm:flex items-center gap-2 bg-slate-900/70 border border-sky-500/20 px-3 py-1.5 rounded-xl text-xs backdrop-blur-md">
+              <span className="text-slate-300 font-medium">{sessionData.metadata.circuitName}</span>
               <span className="inline-flex items-center gap-1 text-emerald-400 bg-emerald-950/60 border border-emerald-800/60 px-2 py-0.5 rounded-md text-[10px] font-bold">
                 <CheckCircle2 className="w-3 h-3" /> Completed
               </span>
@@ -141,7 +141,7 @@ export function App() {
           />
         </section>
 
-        {/* Tyre Strategy & Degradation Timeline (Phase 2) */}
+        {/* Tyre Strategy & Degradation Timeline */}
         <section aria-label="Tyre Strategy and Degradation">
           <StintTimeline
             driverA={driverA}
@@ -152,7 +152,7 @@ export function App() {
           />
         </section>
 
-        {/* Sector Analytics & Theoretical Best Lap (Phase 3) */}
+        {/* Sector Analytics & Theoretical Best Lap */}
         <section aria-label="Sector Analytics and Theoretical Best Lap">
           <SectorAnalysis
             summary={comparison.sectorSummary}
@@ -191,12 +191,12 @@ export function App() {
       </main>
 
       {/* Footer & Provenance Disclaimer */}
-      <footer className="border-t border-white/5 bg-zinc-950/80 backdrop-blur-md py-6 px-4 text-center text-xs text-zinc-500">
+      <footer className="border-t border-sky-500/20 bg-slate-950/70 backdrop-blur-md py-6 px-4 text-center text-xs text-slate-400">
         <div className="max-w-7xl mx-auto space-y-1.5">
           <p>
             Data Provenance: {sessionData.metadata.sourceAttribution}. Built strictly for post-session engineering analysis.
           </p>
-          <p className="text-[11px] text-zinc-600">
+          <p className="text-[11px] text-slate-500">
             Formula 1 and F1 are registered trademarks of Formula One Licensing B.V. Not associated with or endorsed by Formula One companies.
           </p>
         </div>
