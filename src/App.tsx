@@ -5,6 +5,7 @@ import { defaultSessionRepository } from '@/services/sessionRepository'
 import { DriverSelector } from '@/components/DriverSelector'
 import { MetricSummary } from '@/components/MetricSummary'
 import { StintTimeline } from '@/components/StintTimeline'
+import { SectorAnalysis } from '@/components/SectorAnalysis'
 import { LapChart } from '@/components/LapChart'
 import { CumulativeDeltaChart } from '@/components/CumulativeDeltaChart'
 import { LapTable } from '@/components/LapTable'
@@ -131,6 +132,15 @@ export function App() {
             stintsA={comparison.stintsA}
             stintsB={comparison.stintsB}
             totalLaps={sessionData.metadata.totalLaps}
+          />
+        </section>
+
+        {/* Sector Analytics & Theoretical Best Lap (Phase 3) */}
+        <section aria-label="Sector Analytics and Theoretical Best Lap">
+          <SectorAnalysis
+            summary={comparison.sectorSummary}
+            driverA={driverA}
+            driverB={driverB}
           />
         </section>
 

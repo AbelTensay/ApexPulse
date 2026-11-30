@@ -74,6 +74,40 @@ export interface StintSummary {
   fastestLapMs: Milliseconds | null
 }
 
+export interface SectorBests {
+  bestS1Ms: Milliseconds | null
+  bestS1Lap: LapNumber | null
+  bestS2Ms: Milliseconds | null
+  bestS2Lap: LapNumber | null
+  bestS3Ms: Milliseconds | null
+  bestS3Lap: LapNumber | null
+  theoreticalBestLapMs: Milliseconds | null
+  actualFastestLapMs: Milliseconds | null
+  potentialDeltaMs: Milliseconds | null // (actual - theoretical)
+}
+
+export interface DriverSectorProfile {
+  driverCode: DriverCode
+  bests: SectorBests
+  avgCleanS1Ms: Milliseconds | null
+  avgCleanS2Ms: Milliseconds | null
+  avgCleanS3Ms: Milliseconds | null
+}
+
+export interface SectorComparisonSummary {
+  driverA: DriverSectorProfile
+  driverB: DriverSectorProfile
+  overallBestS1: { ms: Milliseconds; driverCode: DriverCode; lap: LapNumber } | null
+  overallBestS2: { ms: Milliseconds; driverCode: DriverCode; lap: LapNumber } | null
+  overallBestS3: { ms: Milliseconds; driverCode: DriverCode; lap: LapNumber } | null
+  overallTheoreticalBestMs: Milliseconds | null
+  avgSectorDeltasMs: {
+    s1: Milliseconds | null // B - A: positive = A faster in S1
+    s2: Milliseconds | null // B - A: positive = A faster in S2
+    s3: Milliseconds | null // B - A: positive = A faster in S3
+  }
+}
+
 export interface SessionComparisonResult {
   driverA: DriverInfo
   driverB: DriverInfo
@@ -84,4 +118,5 @@ export interface SessionComparisonResult {
   avgCleanDeltaMs: Milliseconds | null
   stintsA: StintSummary[]
   stintsB: StintSummary[]
+  sectorSummary: SectorComparisonSummary
 }

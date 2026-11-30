@@ -8,6 +8,7 @@ import type {
 } from './types'
 import { formatDelta, formatLapTime } from './formatters'
 import { extractDriverStints } from './stintEngine'
+import { calculateDriverSectorProfile, compareSectorProfiles } from './sectorEngine'
 
 export function compareDriversLaps(
   driverA: DriverInfo,
@@ -109,6 +110,18 @@ export function compareDriversLaps(
   const stintsA = extractDriverStints(driverA.code, lapsA)
   const stintsB = extractDriverStints(driverB.code, lapsB)
 
+  const profileA = calculateDriverSectorProfile(
+    driverA.code,
+    lapsA,
+    fastestLapA?.durationMs ?? null,
+  )
+  const profileB = calculateDriverSectorProfile(
+    driverB.code,
+    lapsB,
+    fastestLapB?.durationMs ?? null,
+  )
+  const sectorSummary = compareSectorProfiles(profileA, profileB)
+
   return {
     driverA,
     driverB,
@@ -119,5 +132,6 @@ export function compareDriversLaps(
     avgCleanDeltaMs,
     stintsA,
     stintsB,
+    sectorSummary,
   }
 }
