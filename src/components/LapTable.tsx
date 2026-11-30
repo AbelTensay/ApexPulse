@@ -1,0 +1,176 @@
+import React, { useState } from 'react'
+import type { ComparisonLapRow, DriverInfo } from '@/domain/types'
+import { getCompoundColor } from '@/domain/formatters'
+import { Filter } from 'lucide-react'
+
+interface LapTableProps {
+  rows: ComparisonLapRow[]
+  driverA: DriverInfo
+  driverB: DriverInfo
+}
+
+export const LapTable: React.FC<LapTableProps> = ({ rows, driverA, driverB }) => {
+  const [onlyCleanLaps, setOnlyCleanLaps] = useState(false)
+
+  const displayedRows = onlyCleanLaps ? rows.filter((r) => r.isCleanComparison) : rows
+
+  return (
+    <div className="bg-zinc-900/90 border border-zinc-800 rounded-xl overflow-hidden shadow-md mt-6">
+      {/* Table Toolbar */}
+      <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 border-b border-zinc-800 bg-zinc-900">
+        <h3 className="text-sm font-semibold text-zinc-100 uppercase tracking-wider flex items-center gap-2">
+          Lap-by-Lap Data Table
+          <span className="text-xs font-normal text-zinc-400">({displayedRows.length} laps shown)</span>
+        </h3>
+
+        <div className="flex items-center gap-2">
+          <label className="flex items-center gap-2 text-xs text-zinc-300 cursor-pointer select-none bg-zinc-800/80 px-2.5 py-1.5 rounded-lg border border-zinc-700/60 hover:border-zinc-600 transition-colors">
+            <Filter className="w-3.5 h-3.5 text-zinc-400" />
+            <span>Clean pace only (exclude pit laps)</span>
+            <input
+              type="checkbox"
+              checked={onlyCleanLaps}
+              onChange={(e) => setOnlyCleanLaps(e.target.checked)}
+              className="rounded bg-zinc-700 border-zinc-600 text-red-500 focus:ring-0 cursor-pointer"
+            />
+          </label>
+        </div>
+      </div>
+
+      {/* Table Scroller */}
+      <div className="overflow-x-auto max-h-[460px] overflow-y-auto">
+        <table className="w-full text-left text-xs font-sans">
+          <thead className="bg-zinc-950 text-zinc-400 uppercase tracking-wider sticky top-0 z-10 border-b border-zinc-800">
+            <tr>
+              <th scope="col" className="px-3 py-3 font-semibold text-center w-14">Lap</th>
+              <th scope="col" className="px-3 py-3 font-semibold">Tyre (A)</th>
+              <th scope="col" className="px-3 py-3 font-semibold" style={{ color: driverA.teamColor }}>
+                {driverA.code} Time
+              </th>
+              <th scope="col" className="px-3 py-3 font-semibold">Tyre (B)</th>
+              <th scope="col" className="px-3 py-3 font-semibold" style={{ color: driverB.teamColor }}>
+                {driverB.code} Time
+              </th>
+              <th scope="col" className="px-3 py-3 font-semibold text-center">Lap Delta (B - A)</th>
+              <th scope="col" className="px-3 py-3 font-semibold text-right">Cumul. Gap</th>
+              <th scope="col" className="px-3 py-3 font-semibold text-center">Lap Notes</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-zinc-800/60 font-mono">
+            {displayedRows.map((row) => {
+              const lapA = row.driverALap
+              const lapB = row.driverBLap
+
+              const isFasterA = row.fasterDriver === 'A'
+              const isFasterB = row.fasterDriver === 'B'
+
+              return (
+                <tr
+                  key={row.lapNumber}
+                  className={`hover:bg-zinc-800/40 transition-colors ${
+                    !row.isCleanComparison ? 'opacity-65 bg-zinc-950/40' : ''
+                  }`}
+                >
+                  {/* Lap Number */}
+                  <td className="px-3 py-2.5 text-center font-bold text-zinc-300">
+                    {row.lapNumber}
+                  </td>
+
+                  {/* Compound A */}
+                  <td className="px-3 py-2.5 font-sans">
+                    {lapA ? (
+                      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-[11px] font-semibold bg-zinc-800 border border-zinc-700">
+                        <span
+                          className="w-2 h-2 rounded-full shrink-0"
+                          style={{ backgroundColor: getCompoundColor(lapA.compound) }}
+                        />
+                        {lapA.compound[0]} L{lapA.tyreAgeLaps}
+                      </span>
+                    ) : (
+                      '—'
+                    )}
+                  </td>
+
+                  {/* Driver A Time */}
+                  <td
+                    className={`px-3 py-2.5 ${
+                      isFasterA ? 'font-bold text-zinc-100' : 'text-zinc-400'
+                    }`}
+                  >
+                    {row.formattedTimeA}
+                  </td>
+
+                  {/* Compound B */}
+                  <td className="px-3 py-2.5 font-sans">
+                    {lapB ? (
+                      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-[11px] font-semibold bg-zinc-800 border border-zinc-700">
+                        <span
+                          className="w-2 h-2 rounded-full shrink-0"
+                          style={{ backgroundColor: getCompoundColor(lapB.compound) }}
+                        />
+                        {lapB.compound[0]} L{lapB.tyreAgeLaps}
+                      </span>
+                    ) : (
+                      '—'
+                    )}
+                  </td>
+
+                  {/* Driver B Time */}
+                  <td
+                    className={`px-3 py-2.5 ${
+                      isFasterB ? 'font-bold text-zinc-100' : 'text-zinc-400'
+                    }`}
+                  >
+                    {row.formattedTimeB}
+                  </td>
+
+                  {/* Delta */}
+                  <td className="px-3 py-2.5 text-center">
+                    {row.deltaMs !== null ? (
+                      <span
+                        className={`inline-block px-2 py-0.5 rounded font-mono text-[11px] font-semibold ${
+                          row.deltaMs > 0
+                            ? 'bg-emerald-950/70 text-emerald-400 border border-emerald-800/50'
+                            : row.deltaMs < 0
+                            ? 'bg-rose-950/70 text-rose-400 border border-rose-800/50'
+                            : 'bg-zinc-800 text-zinc-300'
+                        }`}
+                      >
+                        {row.formattedDelta}
+                      </span>
+                    ) : (
+                      <span className="text-zinc-500">—</span>
+                    )}
+                  </td>
+
+                  {/* Cumulative Gap */}
+                  <td className="px-3 py-2.5 text-right text-zinc-300">
+                    {row.cumulativeDeltaMs !== null
+                      ? `${(row.cumulativeDeltaMs / 1000).toFixed(2)}s`
+                      : '—'}
+                  </td>
+
+                  {/* Lap Notes / Outlier flags */}
+                  <td className="px-3 py-2.5 text-center font-sans">
+                    {lapA?.isPitInLap || lapB?.isPitInLap ? (
+                      <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-950/80 text-amber-300 border border-amber-800">
+                        PIT IN {lapA?.isPitInLap ? driverA.code : ''}{' '}
+                        {lapB?.isPitInLap ? driverB.code : ''}
+                      </span>
+                    ) : lapA?.isPitOutLap || lapB?.isPitOutLap ? (
+                      <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-blue-950/80 text-blue-300 border border-blue-800">
+                        OUT LAP
+                      </span>
+                    ) : (
+                      <span className="text-zinc-500 text-[11px]">Clean</span>
+                    )}
+                  </td>
+                </tr>
+              )
+            })}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  )
+}

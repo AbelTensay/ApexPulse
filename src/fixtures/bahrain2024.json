@@ -1,0 +1,3470 @@
+{
+  "metadata": {
+    "sessionKey": "9472",
+    "sessionName": "2024 Bahrain Grand Prix - Race",
+    "circuitName": "Bahrain International Circuit",
+    "year": 2024,
+    "totalLaps": 57,
+    "sourceAttribution": "FIA / OpenF1 Verified Completed Session Data",
+    "drivers": [
+      {
+        "code": "VER",
+        "number": 1,
+        "name": "Max Verstappen",
+        "team": "Red Bull Racing",
+        "teamColor": "#3671C6"
+      },
+      {
+        "code": "LEC",
+        "number": 16,
+        "name": "Charles Leclerc",
+        "team": "Ferrari",
+        "teamColor": "#E80020"
+      },
+      {
+        "code": "SAI",
+        "number": 55,
+        "name": "Carlos Sainz",
+        "team": "Ferrari",
+        "teamColor": "#E80020"
+      },
+      {
+        "code": "NOR",
+        "number": 4,
+        "name": "Lando Norris",
+        "team": "McLaren",
+        "teamColor": "#FF8000"
+      }
+    ]
+  },
+  "laps": {
+    "VER": [
+      {
+        "lapNumber": 1,
+        "driverCode": "VER",
+        "lapDurationMs": 96520,
+        "sectors": {
+          "sector1Ms": 30404,
+          "sector2Ms": 41311,
+          "sector3Ms": 24805
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 1,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 2,
+        "driverCode": "VER",
+        "lapDurationMs": 94493,
+        "sectors": {
+          "sector1Ms": 29765,
+          "sector2Ms": 40443,
+          "sector3Ms": 24285
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 2,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 3,
+        "driverCode": "VER",
+        "lapDurationMs": 94420,
+        "sectors": {
+          "sector1Ms": 29742,
+          "sector2Ms": 40412,
+          "sector3Ms": 24266
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 3,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 4,
+        "driverCode": "VER",
+        "lapDurationMs": 94323,
+        "sectors": {
+          "sector1Ms": 29712,
+          "sector2Ms": 40370,
+          "sector3Ms": 24241
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 4,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 5,
+        "driverCode": "VER",
+        "lapDurationMs": 94352,
+        "sectors": {
+          "sector1Ms": 29721,
+          "sector2Ms": 40383,
+          "sector3Ms": 24248
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 5,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 6,
+        "driverCode": "VER",
+        "lapDurationMs": 94539,
+        "sectors": {
+          "sector1Ms": 29780,
+          "sector2Ms": 40463,
+          "sector3Ms": 24296
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 6,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 7,
+        "driverCode": "VER",
+        "lapDurationMs": 94773,
+        "sectors": {
+          "sector1Ms": 29853,
+          "sector2Ms": 40563,
+          "sector3Ms": 24357
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 7,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 8,
+        "driverCode": "VER",
+        "lapDurationMs": 94898,
+        "sectors": {
+          "sector1Ms": 29893,
+          "sector2Ms": 40616,
+          "sector3Ms": 24389
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 8,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 9,
+        "driverCode": "VER",
+        "lapDurationMs": 94859,
+        "sectors": {
+          "sector1Ms": 29881,
+          "sector2Ms": 40600,
+          "sector3Ms": 24378
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 9,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 10,
+        "driverCode": "VER",
+        "lapDurationMs": 94752,
+        "sectors": {
+          "sector1Ms": 29847,
+          "sector2Ms": 40554,
+          "sector3Ms": 24351
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 10,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 11,
+        "driverCode": "VER",
+        "lapDurationMs": 94735,
+        "sectors": {
+          "sector1Ms": 29842,
+          "sector2Ms": 40547,
+          "sector3Ms": 24346
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 11,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 12,
+        "driverCode": "VER",
+        "lapDurationMs": 94883,
+        "sectors": {
+          "sector1Ms": 29888,
+          "sector2Ms": 40610,
+          "sector3Ms": 24385
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 12,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 13,
+        "driverCode": "VER",
+        "lapDurationMs": 95120,
+        "sectors": {
+          "sector1Ms": 29963,
+          "sector2Ms": 40711,
+          "sector3Ms": 24446
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 13,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 14,
+        "driverCode": "VER",
+        "lapDurationMs": 95288,
+        "sectors": {
+          "sector1Ms": 30016,
+          "sector2Ms": 40783,
+          "sector3Ms": 24489
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 14,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 15,
+        "driverCode": "VER",
+        "lapDurationMs": 95292,
+        "sectors": {
+          "sector1Ms": 30017,
+          "sector2Ms": 40785,
+          "sector3Ms": 24490
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 15,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 16,
+        "driverCode": "VER",
+        "lapDurationMs": 95188,
+        "sectors": {
+          "sector1Ms": 29984,
+          "sector2Ms": 40740,
+          "sector3Ms": 24464
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 16,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 17,
+        "driverCode": "VER",
+        "lapDurationMs": 114879,
+        "sectors": {
+          "sector1Ms": 36187,
+          "sector2Ms": 49168,
+          "sector3Ms": 29524
+        },
+        "isPitInLap": true,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 17,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 18,
+        "driverCode": "VER",
+        "lapDurationMs": 100244,
+        "sectors": {
+          "sector1Ms": 31577,
+          "sector2Ms": 42904,
+          "sector3Ms": 25763
+        },
+        "isPitInLap": false,
+        "isPitOutLap": true,
+        "compound": "HARD",
+        "tyreAgeLaps": 1,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 19,
+        "driverCode": "VER",
+        "lapDurationMs": 94306,
+        "sectors": {
+          "sector1Ms": 29706,
+          "sector2Ms": 40363,
+          "sector3Ms": 24237
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 2,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 20,
+        "driverCode": "VER",
+        "lapDurationMs": 94484,
+        "sectors": {
+          "sector1Ms": 29762,
+          "sector2Ms": 40439,
+          "sector3Ms": 24283
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 3,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 21,
+        "driverCode": "VER",
+        "lapDurationMs": 94510,
+        "sectors": {
+          "sector1Ms": 29771,
+          "sector2Ms": 40450,
+          "sector3Ms": 24289
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 4,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 22,
+        "driverCode": "VER",
+        "lapDurationMs": 94398,
+        "sectors": {
+          "sector1Ms": 29735,
+          "sector2Ms": 40402,
+          "sector3Ms": 24261
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 5,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 23,
+        "driverCode": "VER",
+        "lapDurationMs": 94287,
+        "sectors": {
+          "sector1Ms": 29700,
+          "sector2Ms": 40355,
+          "sector3Ms": 24232
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 6,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 24,
+        "driverCode": "VER",
+        "lapDurationMs": 94316,
+        "sectors": {
+          "sector1Ms": 29710,
+          "sector2Ms": 40367,
+          "sector3Ms": 24239
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 7,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 25,
+        "driverCode": "VER",
+        "lapDurationMs": 94496,
+        "sectors": {
+          "sector1Ms": 29766,
+          "sector2Ms": 40444,
+          "sector3Ms": 24286
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 8,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 26,
+        "driverCode": "VER",
+        "lapDurationMs": 94697,
+        "sectors": {
+          "sector1Ms": 29830,
+          "sector2Ms": 40530,
+          "sector3Ms": 24337
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 9,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 27,
+        "driverCode": "VER",
+        "lapDurationMs": 94772,
+        "sectors": {
+          "sector1Ms": 29853,
+          "sector2Ms": 40562,
+          "sector3Ms": 24357
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 10,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 28,
+        "driverCode": "VER",
+        "lapDurationMs": 94688,
+        "sectors": {
+          "sector1Ms": 29827,
+          "sector2Ms": 40526,
+          "sector3Ms": 24335
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 11,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 29,
+        "driverCode": "VER",
+        "lapDurationMs": 94560,
+        "sectors": {
+          "sector1Ms": 29786,
+          "sector2Ms": 40472,
+          "sector3Ms": 24302
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 12,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 30,
+        "driverCode": "VER",
+        "lapDurationMs": 94542,
+        "sectors": {
+          "sector1Ms": 29781,
+          "sector2Ms": 40464,
+          "sector3Ms": 24297
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 13,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 31,
+        "driverCode": "VER",
+        "lapDurationMs": 94687,
+        "sectors": {
+          "sector1Ms": 29826,
+          "sector2Ms": 40526,
+          "sector3Ms": 24335
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 14,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 32,
+        "driverCode": "VER",
+        "lapDurationMs": 94899,
+        "sectors": {
+          "sector1Ms": 29893,
+          "sector2Ms": 40617,
+          "sector3Ms": 24389
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 15,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 33,
+        "driverCode": "VER",
+        "lapDurationMs": 95019,
+        "sectors": {
+          "sector1Ms": 29931,
+          "sector2Ms": 40668,
+          "sector3Ms": 24420
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 16,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 34,
+        "driverCode": "VER",
+        "lapDurationMs": 94975,
+        "sectors": {
+          "sector1Ms": 29917,
+          "sector2Ms": 40649,
+          "sector3Ms": 24409
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 17,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 35,
+        "driverCode": "VER",
+        "lapDurationMs": 94842,
+        "sectors": {
+          "sector1Ms": 29875,
+          "sector2Ms": 40592,
+          "sector3Ms": 24375
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 18,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 36,
+        "driverCode": "VER",
+        "lapDurationMs": 94781,
+        "sectors": {
+          "sector1Ms": 29856,
+          "sector2Ms": 40566,
+          "sector3Ms": 24359
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 19,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 37,
+        "driverCode": "VER",
+        "lapDurationMs": 114761,
+        "sectors": {
+          "sector1Ms": 36150,
+          "sector2Ms": 49118,
+          "sector3Ms": 29493
+        },
+        "isPitInLap": true,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 20,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 38,
+        "driverCode": "VER",
+        "lapDurationMs": 99925,
+        "sectors": {
+          "sector1Ms": 31476,
+          "sector2Ms": 42768,
+          "sector3Ms": 25681
+        },
+        "isPitInLap": false,
+        "isPitOutLap": true,
+        "compound": "SOFT",
+        "tyreAgeLaps": 1,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 39,
+        "driverCode": "VER",
+        "lapDurationMs": 92608,
+        "sectors": {
+          "sector1Ms": 29172,
+          "sector2Ms": 39636,
+          "sector3Ms": 23800
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 2,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 40,
+        "driverCode": "VER",
+        "lapDurationMs": 94529,
+        "sectors": {
+          "sector1Ms": 29777,
+          "sector2Ms": 40458,
+          "sector3Ms": 24294
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 3,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 41,
+        "driverCode": "VER",
+        "lapDurationMs": 94431,
+        "sectors": {
+          "sector1Ms": 29746,
+          "sector2Ms": 40416,
+          "sector3Ms": 24269
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 4,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 42,
+        "driverCode": "VER",
+        "lapDurationMs": 94360,
+        "sectors": {
+          "sector1Ms": 29723,
+          "sector2Ms": 40386,
+          "sector3Ms": 24251
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 5,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 43,
+        "driverCode": "VER",
+        "lapDurationMs": 94440,
+        "sectors": {
+          "sector1Ms": 29749,
+          "sector2Ms": 40420,
+          "sector3Ms": 24271
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 6,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 44,
+        "driverCode": "VER",
+        "lapDurationMs": 94658,
+        "sectors": {
+          "sector1Ms": 29817,
+          "sector2Ms": 40514,
+          "sector3Ms": 24327
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 7,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 45,
+        "driverCode": "VER",
+        "lapDurationMs": 94873,
+        "sectors": {
+          "sector1Ms": 29885,
+          "sector2Ms": 40606,
+          "sector3Ms": 24382
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 8,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 46,
+        "driverCode": "VER",
+        "lapDurationMs": 94947,
+        "sectors": {
+          "sector1Ms": 29908,
+          "sector2Ms": 40637,
+          "sector3Ms": 24402
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 9,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 47,
+        "driverCode": "VER",
+        "lapDurationMs": 94872,
+        "sectors": {
+          "sector1Ms": 29885,
+          "sector2Ms": 40605,
+          "sector3Ms": 24382
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 10,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 48,
+        "driverCode": "VER",
+        "lapDurationMs": 94776,
+        "sectors": {
+          "sector1Ms": 29854,
+          "sector2Ms": 40564,
+          "sector3Ms": 24358
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 11,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 49,
+        "driverCode": "VER",
+        "lapDurationMs": 94808,
+        "sectors": {
+          "sector1Ms": 29865,
+          "sector2Ms": 40578,
+          "sector3Ms": 24365
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 12,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 50,
+        "driverCode": "VER",
+        "lapDurationMs": 94997,
+        "sectors": {
+          "sector1Ms": 29924,
+          "sector2Ms": 40659,
+          "sector3Ms": 24414
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 13,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 51,
+        "driverCode": "VER",
+        "lapDurationMs": 95230,
+        "sectors": {
+          "sector1Ms": 29997,
+          "sector2Ms": 40758,
+          "sector3Ms": 24475
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 14,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 52,
+        "driverCode": "VER",
+        "lapDurationMs": 95352,
+        "sectors": {
+          "sector1Ms": 30036,
+          "sector2Ms": 40811,
+          "sector3Ms": 24505
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 15,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 53,
+        "driverCode": "VER",
+        "lapDurationMs": 95311,
+        "sectors": {
+          "sector1Ms": 30023,
+          "sector2Ms": 40793,
+          "sector3Ms": 24495
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 16,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 54,
+        "driverCode": "VER",
+        "lapDurationMs": 95204,
+        "sectors": {
+          "sector1Ms": 29989,
+          "sector2Ms": 40747,
+          "sector3Ms": 24468
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 17,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 55,
+        "driverCode": "VER",
+        "lapDurationMs": 95190,
+        "sectors": {
+          "sector1Ms": 29985,
+          "sector2Ms": 40741,
+          "sector3Ms": 24464
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 18,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 56,
+        "driverCode": "VER",
+        "lapDurationMs": 95341,
+        "sectors": {
+          "sector1Ms": 30032,
+          "sector2Ms": 40806,
+          "sector3Ms": 24503
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 19,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 57,
+        "driverCode": "VER",
+        "lapDurationMs": 95578,
+        "sectors": {
+          "sector1Ms": 30107,
+          "sector2Ms": 40907,
+          "sector3Ms": 24564
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 20,
+        "flagStatus": "GREEN"
+      }
+    ],
+    "LEC": [
+      {
+        "lapNumber": 1,
+        "driverCode": "LEC",
+        "lapDurationMs": 97840,
+        "sectors": {
+          "sector1Ms": 30820,
+          "sector2Ms": 41876,
+          "sector3Ms": 25144
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 1,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 2,
+        "driverCode": "LEC",
+        "lapDurationMs": 95893,
+        "sectors": {
+          "sector1Ms": 30206,
+          "sector2Ms": 41042,
+          "sector3Ms": 24645
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 2,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 3,
+        "driverCode": "LEC",
+        "lapDurationMs": 95820,
+        "sectors": {
+          "sector1Ms": 30183,
+          "sector2Ms": 41011,
+          "sector3Ms": 24626
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 3,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 4,
+        "driverCode": "LEC",
+        "lapDurationMs": 95723,
+        "sectors": {
+          "sector1Ms": 30153,
+          "sector2Ms": 40969,
+          "sector3Ms": 24601
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 4,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 5,
+        "driverCode": "LEC",
+        "lapDurationMs": 95752,
+        "sectors": {
+          "sector1Ms": 30162,
+          "sector2Ms": 40982,
+          "sector3Ms": 24608
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 5,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 6,
+        "driverCode": "LEC",
+        "lapDurationMs": 95939,
+        "sectors": {
+          "sector1Ms": 30221,
+          "sector2Ms": 41062,
+          "sector3Ms": 24656
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 6,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 7,
+        "driverCode": "LEC",
+        "lapDurationMs": 96173,
+        "sectors": {
+          "sector1Ms": 30294,
+          "sector2Ms": 41162,
+          "sector3Ms": 24717
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 7,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 8,
+        "driverCode": "LEC",
+        "lapDurationMs": 96298,
+        "sectors": {
+          "sector1Ms": 30334,
+          "sector2Ms": 41216,
+          "sector3Ms": 24748
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 8,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 9,
+        "driverCode": "LEC",
+        "lapDurationMs": 96259,
+        "sectors": {
+          "sector1Ms": 30322,
+          "sector2Ms": 41199,
+          "sector3Ms": 24738
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 9,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 10,
+        "driverCode": "LEC",
+        "lapDurationMs": 96152,
+        "sectors": {
+          "sector1Ms": 30288,
+          "sector2Ms": 41153,
+          "sector3Ms": 24711
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 10,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 11,
+        "driverCode": "LEC",
+        "lapDurationMs": 114511,
+        "sectors": {
+          "sector1Ms": 36071,
+          "sector2Ms": 49011,
+          "sector3Ms": 29429
+        },
+        "isPitInLap": true,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 11,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 12,
+        "driverCode": "LEC",
+        "lapDurationMs": 100199,
+        "sectors": {
+          "sector1Ms": 31563,
+          "sector2Ms": 42885,
+          "sector3Ms": 25751
+        },
+        "isPitInLap": false,
+        "isPitOutLap": true,
+        "compound": "HARD",
+        "tyreAgeLaps": 1,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 13,
+        "driverCode": "LEC",
+        "lapDurationMs": 95755,
+        "sectors": {
+          "sector1Ms": 30163,
+          "sector2Ms": 40983,
+          "sector3Ms": 24609
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 2,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 14,
+        "driverCode": "LEC",
+        "lapDurationMs": 95898,
+        "sectors": {
+          "sector1Ms": 30208,
+          "sector2Ms": 41044,
+          "sector3Ms": 24646
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 3,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 15,
+        "driverCode": "LEC",
+        "lapDurationMs": 94977,
+        "sectors": {
+          "sector1Ms": 29918,
+          "sector2Ms": 40650,
+          "sector3Ms": 24409
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 4,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 16,
+        "driverCode": "LEC",
+        "lapDurationMs": 94848,
+        "sectors": {
+          "sector1Ms": 29877,
+          "sector2Ms": 40595,
+          "sector3Ms": 24376
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 5,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 17,
+        "driverCode": "LEC",
+        "lapDurationMs": 94766,
+        "sectors": {
+          "sector1Ms": 29851,
+          "sector2Ms": 40560,
+          "sector3Ms": 24355
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 6,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 18,
+        "driverCode": "LEC",
+        "lapDurationMs": 94844,
+        "sectors": {
+          "sector1Ms": 29876,
+          "sector2Ms": 40593,
+          "sector3Ms": 24375
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 7,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 19,
+        "driverCode": "LEC",
+        "lapDurationMs": 95046,
+        "sectors": {
+          "sector1Ms": 29939,
+          "sector2Ms": 40680,
+          "sector3Ms": 24427
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 8,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 20,
+        "driverCode": "LEC",
+        "lapDurationMs": 95224,
+        "sectors": {
+          "sector1Ms": 29996,
+          "sector2Ms": 40756,
+          "sector3Ms": 24472
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 9,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 21,
+        "driverCode": "LEC",
+        "lapDurationMs": 95250,
+        "sectors": {
+          "sector1Ms": 30004,
+          "sector2Ms": 40767,
+          "sector3Ms": 24479
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 10,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 22,
+        "driverCode": "LEC",
+        "lapDurationMs": 95138,
+        "sectors": {
+          "sector1Ms": 29968,
+          "sector2Ms": 40719,
+          "sector3Ms": 24451
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 11,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 23,
+        "driverCode": "LEC",
+        "lapDurationMs": 95027,
+        "sectors": {
+          "sector1Ms": 29934,
+          "sector2Ms": 40672,
+          "sector3Ms": 24421
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 12,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 24,
+        "driverCode": "LEC",
+        "lapDurationMs": 95056,
+        "sectors": {
+          "sector1Ms": 29943,
+          "sector2Ms": 40684,
+          "sector3Ms": 24429
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 13,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 25,
+        "driverCode": "LEC",
+        "lapDurationMs": 95236,
+        "sectors": {
+          "sector1Ms": 29999,
+          "sector2Ms": 40761,
+          "sector3Ms": 24476
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 14,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 26,
+        "driverCode": "LEC",
+        "lapDurationMs": 95437,
+        "sectors": {
+          "sector1Ms": 30063,
+          "sector2Ms": 40847,
+          "sector3Ms": 24527
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 15,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 27,
+        "driverCode": "LEC",
+        "lapDurationMs": 95512,
+        "sectors": {
+          "sector1Ms": 30086,
+          "sector2Ms": 40879,
+          "sector3Ms": 24547
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 16,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 28,
+        "driverCode": "LEC",
+        "lapDurationMs": 95428,
+        "sectors": {
+          "sector1Ms": 30060,
+          "sector2Ms": 40843,
+          "sector3Ms": 24525
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 17,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 29,
+        "driverCode": "LEC",
+        "lapDurationMs": 95300,
+        "sectors": {
+          "sector1Ms": 30020,
+          "sector2Ms": 40788,
+          "sector3Ms": 24492
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 18,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 30,
+        "driverCode": "LEC",
+        "lapDurationMs": 95282,
+        "sectors": {
+          "sector1Ms": 30014,
+          "sector2Ms": 40781,
+          "sector3Ms": 24487
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 19,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 31,
+        "driverCode": "LEC",
+        "lapDurationMs": 95427,
+        "sectors": {
+          "sector1Ms": 30060,
+          "sector2Ms": 40843,
+          "sector3Ms": 24524
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 20,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 32,
+        "driverCode": "LEC",
+        "lapDurationMs": 95639,
+        "sectors": {
+          "sector1Ms": 30126,
+          "sector2Ms": 40933,
+          "sector3Ms": 24580
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 21,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 33,
+        "driverCode": "LEC",
+        "lapDurationMs": 95759,
+        "sectors": {
+          "sector1Ms": 30164,
+          "sector2Ms": 40985,
+          "sector3Ms": 24610
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 22,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 34,
+        "driverCode": "LEC",
+        "lapDurationMs": 114830,
+        "sectors": {
+          "sector1Ms": 36171,
+          "sector2Ms": 49147,
+          "sector3Ms": 29512
+        },
+        "isPitInLap": true,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 23,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 35,
+        "driverCode": "LEC",
+        "lapDurationMs": 100035,
+        "sectors": {
+          "sector1Ms": 31511,
+          "sector2Ms": 42815,
+          "sector3Ms": 25709
+        },
+        "isPitInLap": false,
+        "isPitOutLap": true,
+        "compound": "HARD",
+        "tyreAgeLaps": 1,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 36,
+        "driverCode": "LEC",
+        "lapDurationMs": 94090,
+        "sectors": {
+          "sector1Ms": 29638,
+          "sector2Ms": 40271,
+          "sector3Ms": 24181
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 2,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 37,
+        "driverCode": "LEC",
+        "lapDurationMs": 94704,
+        "sectors": {
+          "sector1Ms": 29832,
+          "sector2Ms": 40533,
+          "sector3Ms": 24339
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 3,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 38,
+        "driverCode": "LEC",
+        "lapDurationMs": 94913,
+        "sectors": {
+          "sector1Ms": 29898,
+          "sector2Ms": 40623,
+          "sector3Ms": 24392
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 4,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 39,
+        "driverCode": "LEC",
+        "lapDurationMs": 95073,
+        "sectors": {
+          "sector1Ms": 29948,
+          "sector2Ms": 40691,
+          "sector3Ms": 24434
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 5,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 40,
+        "driverCode": "LEC",
+        "lapDurationMs": 95074,
+        "sectors": {
+          "sector1Ms": 29948,
+          "sector2Ms": 40692,
+          "sector3Ms": 24434
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 6,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 41,
+        "driverCode": "LEC",
+        "lapDurationMs": 94951,
+        "sectors": {
+          "sector1Ms": 29910,
+          "sector2Ms": 40639,
+          "sector3Ms": 24402
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 7,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 42,
+        "driverCode": "LEC",
+        "lapDurationMs": 94855,
+        "sectors": {
+          "sector1Ms": 29879,
+          "sector2Ms": 40598,
+          "sector3Ms": 24378
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 8,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 43,
+        "driverCode": "LEC",
+        "lapDurationMs": 94910,
+        "sectors": {
+          "sector1Ms": 29897,
+          "sector2Ms": 40621,
+          "sector3Ms": 24392
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 9,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 44,
+        "driverCode": "LEC",
+        "lapDurationMs": 95103,
+        "sectors": {
+          "sector1Ms": 29957,
+          "sector2Ms": 40704,
+          "sector3Ms": 24442
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 10,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 45,
+        "driverCode": "LEC",
+        "lapDurationMs": 95293,
+        "sectors": {
+          "sector1Ms": 30017,
+          "sector2Ms": 40785,
+          "sector3Ms": 24491
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 11,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 46,
+        "driverCode": "LEC",
+        "lapDurationMs": 95342,
+        "sectors": {
+          "sector1Ms": 30033,
+          "sector2Ms": 40806,
+          "sector3Ms": 24503
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 12,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 47,
+        "driverCode": "LEC",
+        "lapDurationMs": 95242,
+        "sectors": {
+          "sector1Ms": 30001,
+          "sector2Ms": 40764,
+          "sector3Ms": 24477
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 13,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 48,
+        "driverCode": "LEC",
+        "lapDurationMs": 95121,
+        "sectors": {
+          "sector1Ms": 29963,
+          "sector2Ms": 40712,
+          "sector3Ms": 24446
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 14,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 49,
+        "driverCode": "LEC",
+        "lapDurationMs": 95128,
+        "sectors": {
+          "sector1Ms": 29965,
+          "sector2Ms": 40715,
+          "sector3Ms": 24448
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 15,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 50,
+        "driverCode": "LEC",
+        "lapDurationMs": 95292,
+        "sectors": {
+          "sector1Ms": 30017,
+          "sector2Ms": 40785,
+          "sector3Ms": 24490
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 16,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 51,
+        "driverCode": "LEC",
+        "lapDurationMs": 95500,
+        "sectors": {
+          "sector1Ms": 30083,
+          "sector2Ms": 40874,
+          "sector3Ms": 24543
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 17,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 52,
+        "driverCode": "LEC",
+        "lapDurationMs": 95597,
+        "sectors": {
+          "sector1Ms": 30113,
+          "sector2Ms": 40916,
+          "sector3Ms": 24568
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 18,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 53,
+        "driverCode": "LEC",
+        "lapDurationMs": 95531,
+        "sectors": {
+          "sector1Ms": 30092,
+          "sector2Ms": 40887,
+          "sector3Ms": 24552
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 19,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 54,
+        "driverCode": "LEC",
+        "lapDurationMs": 95399,
+        "sectors": {
+          "sector1Ms": 30051,
+          "sector2Ms": 40831,
+          "sector3Ms": 24517
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 20,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 55,
+        "driverCode": "LEC",
+        "lapDurationMs": 95360,
+        "sectors": {
+          "sector1Ms": 30038,
+          "sector2Ms": 40814,
+          "sector3Ms": 24508
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 21,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 56,
+        "driverCode": "LEC",
+        "lapDurationMs": 95486,
+        "sectors": {
+          "sector1Ms": 30078,
+          "sector2Ms": 40868,
+          "sector3Ms": 24540
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 22,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 57,
+        "driverCode": "LEC",
+        "lapDurationMs": 95698,
+        "sectors": {
+          "sector1Ms": 30145,
+          "sector2Ms": 40959,
+          "sector3Ms": 24594
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 23,
+        "flagStatus": "GREEN"
+      }
+    ],
+    "SAI": [
+      {
+        "lapNumber": 1,
+        "driverCode": "SAI",
+        "lapDurationMs": 97200,
+        "sectors": {
+          "sector1Ms": 30618,
+          "sector2Ms": 41602,
+          "sector3Ms": 24980
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 1,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 2,
+        "driverCode": "SAI",
+        "lapDurationMs": 95093,
+        "sectors": {
+          "sector1Ms": 29954,
+          "sector2Ms": 40700,
+          "sector3Ms": 24439
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 2,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 3,
+        "driverCode": "SAI",
+        "lapDurationMs": 95020,
+        "sectors": {
+          "sector1Ms": 29931,
+          "sector2Ms": 40669,
+          "sector3Ms": 24420
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 3,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 4,
+        "driverCode": "SAI",
+        "lapDurationMs": 94923,
+        "sectors": {
+          "sector1Ms": 29901,
+          "sector2Ms": 40627,
+          "sector3Ms": 24395
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 4,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 5,
+        "driverCode": "SAI",
+        "lapDurationMs": 94952,
+        "sectors": {
+          "sector1Ms": 29910,
+          "sector2Ms": 40639,
+          "sector3Ms": 24403
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 5,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 6,
+        "driverCode": "SAI",
+        "lapDurationMs": 95139,
+        "sectors": {
+          "sector1Ms": 29969,
+          "sector2Ms": 40719,
+          "sector3Ms": 24451
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 6,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 7,
+        "driverCode": "SAI",
+        "lapDurationMs": 95373,
+        "sectors": {
+          "sector1Ms": 30042,
+          "sector2Ms": 40820,
+          "sector3Ms": 24511
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 7,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 8,
+        "driverCode": "SAI",
+        "lapDurationMs": 95498,
+        "sectors": {
+          "sector1Ms": 30082,
+          "sector2Ms": 40873,
+          "sector3Ms": 24543
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 8,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 9,
+        "driverCode": "SAI",
+        "lapDurationMs": 95459,
+        "sectors": {
+          "sector1Ms": 30070,
+          "sector2Ms": 40856,
+          "sector3Ms": 24533
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 9,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 10,
+        "driverCode": "SAI",
+        "lapDurationMs": 95352,
+        "sectors": {
+          "sector1Ms": 30036,
+          "sector2Ms": 40811,
+          "sector3Ms": 24505
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 10,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 11,
+        "driverCode": "SAI",
+        "lapDurationMs": 95335,
+        "sectors": {
+          "sector1Ms": 30031,
+          "sector2Ms": 40803,
+          "sector3Ms": 24501
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 11,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 12,
+        "driverCode": "SAI",
+        "lapDurationMs": 95483,
+        "sectors": {
+          "sector1Ms": 30077,
+          "sector2Ms": 40867,
+          "sector3Ms": 24539
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 12,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 13,
+        "driverCode": "SAI",
+        "lapDurationMs": 95720,
+        "sectors": {
+          "sector1Ms": 30152,
+          "sector2Ms": 40968,
+          "sector3Ms": 24600
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 13,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 14,
+        "driverCode": "SAI",
+        "lapDurationMs": 115074,
+        "sectors": {
+          "sector1Ms": 36248,
+          "sector2Ms": 49252,
+          "sector3Ms": 29574
+        },
+        "isPitInLap": true,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 14,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 15,
+        "driverCode": "SAI",
+        "lapDurationMs": 99809,
+        "sectors": {
+          "sector1Ms": 31440,
+          "sector2Ms": 42718,
+          "sector3Ms": 25651
+        },
+        "isPitInLap": false,
+        "isPitOutLap": true,
+        "compound": "HARD",
+        "tyreAgeLaps": 1,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 16,
+        "driverCode": "SAI",
+        "lapDurationMs": 94828,
+        "sectors": {
+          "sector1Ms": 29871,
+          "sector2Ms": 40586,
+          "sector3Ms": 24371
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 2,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 17,
+        "driverCode": "SAI",
+        "lapDurationMs": 94746,
+        "sectors": {
+          "sector1Ms": 29845,
+          "sector2Ms": 40551,
+          "sector3Ms": 24350
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 3,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 18,
+        "driverCode": "SAI",
+        "lapDurationMs": 94824,
+        "sectors": {
+          "sector1Ms": 29870,
+          "sector2Ms": 40585,
+          "sector3Ms": 24369
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 4,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 19,
+        "driverCode": "SAI",
+        "lapDurationMs": 95026,
+        "sectors": {
+          "sector1Ms": 29933,
+          "sector2Ms": 40671,
+          "sector3Ms": 24422
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 5,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 20,
+        "driverCode": "SAI",
+        "lapDurationMs": 95204,
+        "sectors": {
+          "sector1Ms": 29989,
+          "sector2Ms": 40747,
+          "sector3Ms": 24468
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 6,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 21,
+        "driverCode": "SAI",
+        "lapDurationMs": 95230,
+        "sectors": {
+          "sector1Ms": 29997,
+          "sector2Ms": 40758,
+          "sector3Ms": 24475
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 7,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 22,
+        "driverCode": "SAI",
+        "lapDurationMs": 95118,
+        "sectors": {
+          "sector1Ms": 29962,
+          "sector2Ms": 40711,
+          "sector3Ms": 24445
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 8,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 23,
+        "driverCode": "SAI",
+        "lapDurationMs": 95007,
+        "sectors": {
+          "sector1Ms": 29927,
+          "sector2Ms": 40663,
+          "sector3Ms": 24417
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 9,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 24,
+        "driverCode": "SAI",
+        "lapDurationMs": 95036,
+        "sectors": {
+          "sector1Ms": 29936,
+          "sector2Ms": 40675,
+          "sector3Ms": 24425
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 10,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 25,
+        "driverCode": "SAI",
+        "lapDurationMs": 95216,
+        "sectors": {
+          "sector1Ms": 29993,
+          "sector2Ms": 40752,
+          "sector3Ms": 24471
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 11,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 26,
+        "driverCode": "SAI",
+        "lapDurationMs": 95417,
+        "sectors": {
+          "sector1Ms": 30056,
+          "sector2Ms": 40838,
+          "sector3Ms": 24523
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 12,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 27,
+        "driverCode": "SAI",
+        "lapDurationMs": 95492,
+        "sectors": {
+          "sector1Ms": 30080,
+          "sector2Ms": 40871,
+          "sector3Ms": 24541
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 13,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 28,
+        "driverCode": "SAI",
+        "lapDurationMs": 95408,
+        "sectors": {
+          "sector1Ms": 30054,
+          "sector2Ms": 40835,
+          "sector3Ms": 24519
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 14,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 29,
+        "driverCode": "SAI",
+        "lapDurationMs": 95280,
+        "sectors": {
+          "sector1Ms": 30013,
+          "sector2Ms": 40780,
+          "sector3Ms": 24487
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 15,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 30,
+        "driverCode": "SAI",
+        "lapDurationMs": 95262,
+        "sectors": {
+          "sector1Ms": 30008,
+          "sector2Ms": 40772,
+          "sector3Ms": 24482
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 16,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 31,
+        "driverCode": "SAI",
+        "lapDurationMs": 95407,
+        "sectors": {
+          "sector1Ms": 30053,
+          "sector2Ms": 40834,
+          "sector3Ms": 24520
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 17,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 32,
+        "driverCode": "SAI",
+        "lapDurationMs": 95619,
+        "sectors": {
+          "sector1Ms": 30120,
+          "sector2Ms": 40925,
+          "sector3Ms": 24574
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 18,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 33,
+        "driverCode": "SAI",
+        "lapDurationMs": 95739,
+        "sectors": {
+          "sector1Ms": 30158,
+          "sector2Ms": 40976,
+          "sector3Ms": 24605
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 19,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 34,
+        "driverCode": "SAI",
+        "lapDurationMs": 95695,
+        "sectors": {
+          "sector1Ms": 30144,
+          "sector2Ms": 40957,
+          "sector3Ms": 24594
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 20,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 35,
+        "driverCode": "SAI",
+        "lapDurationMs": 115226,
+        "sectors": {
+          "sector1Ms": 36296,
+          "sector2Ms": 49317,
+          "sector3Ms": 29613
+        },
+        "isPitInLap": true,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 21,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 36,
+        "driverCode": "SAI",
+        "lapDurationMs": 99915,
+        "sectors": {
+          "sector1Ms": 31473,
+          "sector2Ms": 42764,
+          "sector3Ms": 25678
+        },
+        "isPitInLap": false,
+        "isPitOutLap": true,
+        "compound": "HARD",
+        "tyreAgeLaps": 1,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 37,
+        "driverCode": "SAI",
+        "lapDurationMs": 94250,
+        "sectors": {
+          "sector1Ms": 29689,
+          "sector2Ms": 40339,
+          "sector3Ms": 24222
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 2,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 38,
+        "driverCode": "SAI",
+        "lapDurationMs": 94973,
+        "sectors": {
+          "sector1Ms": 29916,
+          "sector2Ms": 40648,
+          "sector3Ms": 24409
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 3,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 39,
+        "driverCode": "SAI",
+        "lapDurationMs": 95133,
+        "sectors": {
+          "sector1Ms": 29967,
+          "sector2Ms": 40717,
+          "sector3Ms": 24449
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 4,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 40,
+        "driverCode": "SAI",
+        "lapDurationMs": 95134,
+        "sectors": {
+          "sector1Ms": 29967,
+          "sector2Ms": 40717,
+          "sector3Ms": 24450
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 5,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 41,
+        "driverCode": "SAI",
+        "lapDurationMs": 95011,
+        "sectors": {
+          "sector1Ms": 29928,
+          "sector2Ms": 40665,
+          "sector3Ms": 24418
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 6,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 42,
+        "driverCode": "SAI",
+        "lapDurationMs": 94915,
+        "sectors": {
+          "sector1Ms": 29898,
+          "sector2Ms": 40624,
+          "sector3Ms": 24393
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 7,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 43,
+        "driverCode": "SAI",
+        "lapDurationMs": 94970,
+        "sectors": {
+          "sector1Ms": 29916,
+          "sector2Ms": 40647,
+          "sector3Ms": 24407
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 8,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 44,
+        "driverCode": "SAI",
+        "lapDurationMs": 95163,
+        "sectors": {
+          "sector1Ms": 29976,
+          "sector2Ms": 40730,
+          "sector3Ms": 24457
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 9,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 45,
+        "driverCode": "SAI",
+        "lapDurationMs": 95353,
+        "sectors": {
+          "sector1Ms": 30036,
+          "sector2Ms": 40811,
+          "sector3Ms": 24506
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 10,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 46,
+        "driverCode": "SAI",
+        "lapDurationMs": 95402,
+        "sectors": {
+          "sector1Ms": 30052,
+          "sector2Ms": 40832,
+          "sector3Ms": 24518
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 11,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 47,
+        "driverCode": "SAI",
+        "lapDurationMs": 95302,
+        "sectors": {
+          "sector1Ms": 30020,
+          "sector2Ms": 40789,
+          "sector3Ms": 24493
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 12,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 48,
+        "driverCode": "SAI",
+        "lapDurationMs": 95181,
+        "sectors": {
+          "sector1Ms": 29982,
+          "sector2Ms": 40737,
+          "sector3Ms": 24462
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 13,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 49,
+        "driverCode": "SAI",
+        "lapDurationMs": 95188,
+        "sectors": {
+          "sector1Ms": 29984,
+          "sector2Ms": 40740,
+          "sector3Ms": 24464
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 14,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 50,
+        "driverCode": "SAI",
+        "lapDurationMs": 95352,
+        "sectors": {
+          "sector1Ms": 30036,
+          "sector2Ms": 40811,
+          "sector3Ms": 24505
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 15,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 51,
+        "driverCode": "SAI",
+        "lapDurationMs": 95560,
+        "sectors": {
+          "sector1Ms": 30101,
+          "sector2Ms": 40900,
+          "sector3Ms": 24559
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 16,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 52,
+        "driverCode": "SAI",
+        "lapDurationMs": 95657,
+        "sectors": {
+          "sector1Ms": 30132,
+          "sector2Ms": 40941,
+          "sector3Ms": 24584
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 17,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 53,
+        "driverCode": "SAI",
+        "lapDurationMs": 95591,
+        "sectors": {
+          "sector1Ms": 30111,
+          "sector2Ms": 40913,
+          "sector3Ms": 24567
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 18,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 54,
+        "driverCode": "SAI",
+        "lapDurationMs": 95459,
+        "sectors": {
+          "sector1Ms": 30070,
+          "sector2Ms": 40856,
+          "sector3Ms": 24533
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 19,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 55,
+        "driverCode": "SAI",
+        "lapDurationMs": 95420,
+        "sectors": {
+          "sector1Ms": 30057,
+          "sector2Ms": 40840,
+          "sector3Ms": 24523
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 20,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 56,
+        "driverCode": "SAI",
+        "lapDurationMs": 95546,
+        "sectors": {
+          "sector1Ms": 30097,
+          "sector2Ms": 40894,
+          "sector3Ms": 24555
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 21,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 57,
+        "driverCode": "SAI",
+        "lapDurationMs": 95758,
+        "sectors": {
+          "sector1Ms": 30164,
+          "sector2Ms": 40984,
+          "sector3Ms": 24610
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 22,
+        "flagStatus": "GREEN"
+      }
+    ],
+    "NOR": [
+      {
+        "lapNumber": 1,
+        "driverCode": "NOR",
+        "lapDurationMs": 97200,
+        "sectors": {
+          "sector1Ms": 30618,
+          "sector2Ms": 41602,
+          "sector3Ms": 24980
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 1,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 2,
+        "driverCode": "NOR",
+        "lapDurationMs": 95093,
+        "sectors": {
+          "sector1Ms": 29954,
+          "sector2Ms": 40700,
+          "sector3Ms": 24439
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 2,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 3,
+        "driverCode": "NOR",
+        "lapDurationMs": 95020,
+        "sectors": {
+          "sector1Ms": 29931,
+          "sector2Ms": 40669,
+          "sector3Ms": 24420
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 3,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 4,
+        "driverCode": "NOR",
+        "lapDurationMs": 94923,
+        "sectors": {
+          "sector1Ms": 29901,
+          "sector2Ms": 40627,
+          "sector3Ms": 24395
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 4,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 5,
+        "driverCode": "NOR",
+        "lapDurationMs": 94952,
+        "sectors": {
+          "sector1Ms": 29910,
+          "sector2Ms": 40639,
+          "sector3Ms": 24403
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 5,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 6,
+        "driverCode": "NOR",
+        "lapDurationMs": 95139,
+        "sectors": {
+          "sector1Ms": 29969,
+          "sector2Ms": 40719,
+          "sector3Ms": 24451
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 6,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 7,
+        "driverCode": "NOR",
+        "lapDurationMs": 95373,
+        "sectors": {
+          "sector1Ms": 30042,
+          "sector2Ms": 40820,
+          "sector3Ms": 24511
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 7,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 8,
+        "driverCode": "NOR",
+        "lapDurationMs": 95498,
+        "sectors": {
+          "sector1Ms": 30082,
+          "sector2Ms": 40873,
+          "sector3Ms": 24543
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 8,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 9,
+        "driverCode": "NOR",
+        "lapDurationMs": 95459,
+        "sectors": {
+          "sector1Ms": 30070,
+          "sector2Ms": 40856,
+          "sector3Ms": 24533
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 9,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 10,
+        "driverCode": "NOR",
+        "lapDurationMs": 95352,
+        "sectors": {
+          "sector1Ms": 30036,
+          "sector2Ms": 40811,
+          "sector3Ms": 24505
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 10,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 11,
+        "driverCode": "NOR",
+        "lapDurationMs": 95335,
+        "sectors": {
+          "sector1Ms": 30031,
+          "sector2Ms": 40803,
+          "sector3Ms": 24501
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 11,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 12,
+        "driverCode": "NOR",
+        "lapDurationMs": 95483,
+        "sectors": {
+          "sector1Ms": 30077,
+          "sector2Ms": 40867,
+          "sector3Ms": 24539
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 12,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 13,
+        "driverCode": "NOR",
+        "lapDurationMs": 115115,
+        "sectors": {
+          "sector1Ms": 36261,
+          "sector2Ms": 49269,
+          "sector3Ms": 29585
+        },
+        "isPitInLap": true,
+        "isPitOutLap": false,
+        "compound": "SOFT",
+        "tyreAgeLaps": 13,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 14,
+        "driverCode": "NOR",
+        "lapDurationMs": 99989,
+        "sectors": {
+          "sector1Ms": 31497,
+          "sector2Ms": 42795,
+          "sector3Ms": 25697
+        },
+        "isPitInLap": false,
+        "isPitOutLap": true,
+        "compound": "HARD",
+        "tyreAgeLaps": 1,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 15,
+        "driverCode": "NOR",
+        "lapDurationMs": 94997,
+        "sectors": {
+          "sector1Ms": 29924,
+          "sector2Ms": 40659,
+          "sector3Ms": 24414
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 2,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 16,
+        "driverCode": "NOR",
+        "lapDurationMs": 94868,
+        "sectors": {
+          "sector1Ms": 29883,
+          "sector2Ms": 40604,
+          "sector3Ms": 24381
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 3,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 17,
+        "driverCode": "NOR",
+        "lapDurationMs": 94786,
+        "sectors": {
+          "sector1Ms": 29858,
+          "sector2Ms": 40568,
+          "sector3Ms": 24360
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 4,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 18,
+        "driverCode": "NOR",
+        "lapDurationMs": 94864,
+        "sectors": {
+          "sector1Ms": 29882,
+          "sector2Ms": 40602,
+          "sector3Ms": 24380
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 5,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 19,
+        "driverCode": "NOR",
+        "lapDurationMs": 95066,
+        "sectors": {
+          "sector1Ms": 29946,
+          "sector2Ms": 40688,
+          "sector3Ms": 24432
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 6,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 20,
+        "driverCode": "NOR",
+        "lapDurationMs": 95244,
+        "sectors": {
+          "sector1Ms": 30002,
+          "sector2Ms": 40764,
+          "sector3Ms": 24478
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 7,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 21,
+        "driverCode": "NOR",
+        "lapDurationMs": 95270,
+        "sectors": {
+          "sector1Ms": 30010,
+          "sector2Ms": 40776,
+          "sector3Ms": 24484
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 8,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 22,
+        "driverCode": "NOR",
+        "lapDurationMs": 95158,
+        "sectors": {
+          "sector1Ms": 29975,
+          "sector2Ms": 40728,
+          "sector3Ms": 24455
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 9,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 23,
+        "driverCode": "NOR",
+        "lapDurationMs": 95047,
+        "sectors": {
+          "sector1Ms": 29940,
+          "sector2Ms": 40680,
+          "sector3Ms": 24427
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 10,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 24,
+        "driverCode": "NOR",
+        "lapDurationMs": 95076,
+        "sectors": {
+          "sector1Ms": 29949,
+          "sector2Ms": 40693,
+          "sector3Ms": 24434
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 11,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 25,
+        "driverCode": "NOR",
+        "lapDurationMs": 95256,
+        "sectors": {
+          "sector1Ms": 30006,
+          "sector2Ms": 40770,
+          "sector3Ms": 24480
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 12,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 26,
+        "driverCode": "NOR",
+        "lapDurationMs": 95457,
+        "sectors": {
+          "sector1Ms": 30069,
+          "sector2Ms": 40856,
+          "sector3Ms": 24532
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 13,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 27,
+        "driverCode": "NOR",
+        "lapDurationMs": 95532,
+        "sectors": {
+          "sector1Ms": 30093,
+          "sector2Ms": 40888,
+          "sector3Ms": 24551
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 14,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 28,
+        "driverCode": "NOR",
+        "lapDurationMs": 95448,
+        "sectors": {
+          "sector1Ms": 30066,
+          "sector2Ms": 40852,
+          "sector3Ms": 24530
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 15,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 29,
+        "driverCode": "NOR",
+        "lapDurationMs": 95320,
+        "sectors": {
+          "sector1Ms": 30026,
+          "sector2Ms": 40797,
+          "sector3Ms": 24497
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 16,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 30,
+        "driverCode": "NOR",
+        "lapDurationMs": 95302,
+        "sectors": {
+          "sector1Ms": 30020,
+          "sector2Ms": 40789,
+          "sector3Ms": 24493
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 17,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 31,
+        "driverCode": "NOR",
+        "lapDurationMs": 95447,
+        "sectors": {
+          "sector1Ms": 30066,
+          "sector2Ms": 40851,
+          "sector3Ms": 24530
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 18,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 32,
+        "driverCode": "NOR",
+        "lapDurationMs": 95659,
+        "sectors": {
+          "sector1Ms": 30133,
+          "sector2Ms": 40942,
+          "sector3Ms": 24584
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 19,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 33,
+        "driverCode": "NOR",
+        "lapDurationMs": 115171,
+        "sectors": {
+          "sector1Ms": 36279,
+          "sector2Ms": 49293,
+          "sector3Ms": 29599
+        },
+        "isPitInLap": true,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 20,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 34,
+        "driverCode": "NOR",
+        "lapDurationMs": 100104,
+        "sectors": {
+          "sector1Ms": 31533,
+          "sector2Ms": 42845,
+          "sector3Ms": 25726
+        },
+        "isPitInLap": false,
+        "isPitOutLap": true,
+        "compound": "HARD",
+        "tyreAgeLaps": 1,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 35,
+        "driverCode": "NOR",
+        "lapDurationMs": 94802,
+        "sectors": {
+          "sector1Ms": 29863,
+          "sector2Ms": 40575,
+          "sector3Ms": 24364
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 2,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 36,
+        "driverCode": "NOR",
+        "lapDurationMs": 94741,
+        "sectors": {
+          "sector1Ms": 29843,
+          "sector2Ms": 40549,
+          "sector3Ms": 24349
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 3,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 37,
+        "driverCode": "NOR",
+        "lapDurationMs": 94844,
+        "sectors": {
+          "sector1Ms": 29876,
+          "sector2Ms": 40593,
+          "sector3Ms": 24375
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 4,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 38,
+        "driverCode": "NOR",
+        "lapDurationMs": 94250,
+        "sectors": {
+          "sector1Ms": 29689,
+          "sector2Ms": 40339,
+          "sector3Ms": 24222
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 5,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 39,
+        "driverCode": "NOR",
+        "lapDurationMs": 95213,
+        "sectors": {
+          "sector1Ms": 29992,
+          "sector2Ms": 40751,
+          "sector3Ms": 24470
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 6,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 40,
+        "driverCode": "NOR",
+        "lapDurationMs": 95214,
+        "sectors": {
+          "sector1Ms": 29992,
+          "sector2Ms": 40752,
+          "sector3Ms": 24470
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 7,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 41,
+        "driverCode": "NOR",
+        "lapDurationMs": 95091,
+        "sectors": {
+          "sector1Ms": 29954,
+          "sector2Ms": 40699,
+          "sector3Ms": 24438
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 8,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 42,
+        "driverCode": "NOR",
+        "lapDurationMs": 94995,
+        "sectors": {
+          "sector1Ms": 29923,
+          "sector2Ms": 40658,
+          "sector3Ms": 24414
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 9,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 43,
+        "driverCode": "NOR",
+        "lapDurationMs": 95050,
+        "sectors": {
+          "sector1Ms": 29941,
+          "sector2Ms": 40681,
+          "sector3Ms": 24428
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 10,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 44,
+        "driverCode": "NOR",
+        "lapDurationMs": 95243,
+        "sectors": {
+          "sector1Ms": 30002,
+          "sector2Ms": 40764,
+          "sector3Ms": 24477
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 11,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 45,
+        "driverCode": "NOR",
+        "lapDurationMs": 95433,
+        "sectors": {
+          "sector1Ms": 30061,
+          "sector2Ms": 40845,
+          "sector3Ms": 24527
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 12,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 46,
+        "driverCode": "NOR",
+        "lapDurationMs": 95482,
+        "sectors": {
+          "sector1Ms": 30077,
+          "sector2Ms": 40866,
+          "sector3Ms": 24539
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 13,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 47,
+        "driverCode": "NOR",
+        "lapDurationMs": 95382,
+        "sectors": {
+          "sector1Ms": 30045,
+          "sector2Ms": 40823,
+          "sector3Ms": 24514
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 14,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 48,
+        "driverCode": "NOR",
+        "lapDurationMs": 95261,
+        "sectors": {
+          "sector1Ms": 30007,
+          "sector2Ms": 40772,
+          "sector3Ms": 24482
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 15,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 49,
+        "driverCode": "NOR",
+        "lapDurationMs": 95268,
+        "sectors": {
+          "sector1Ms": 30009,
+          "sector2Ms": 40775,
+          "sector3Ms": 24484
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 16,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 50,
+        "driverCode": "NOR",
+        "lapDurationMs": 95432,
+        "sectors": {
+          "sector1Ms": 30061,
+          "sector2Ms": 40845,
+          "sector3Ms": 24526
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 17,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 51,
+        "driverCode": "NOR",
+        "lapDurationMs": 95640,
+        "sectors": {
+          "sector1Ms": 30127,
+          "sector2Ms": 40934,
+          "sector3Ms": 24579
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 18,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 52,
+        "driverCode": "NOR",
+        "lapDurationMs": 95737,
+        "sectors": {
+          "sector1Ms": 30157,
+          "sector2Ms": 40975,
+          "sector3Ms": 24605
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 19,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 53,
+        "driverCode": "NOR",
+        "lapDurationMs": 95671,
+        "sectors": {
+          "sector1Ms": 30136,
+          "sector2Ms": 40947,
+          "sector3Ms": 24588
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 20,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 54,
+        "driverCode": "NOR",
+        "lapDurationMs": 95539,
+        "sectors": {
+          "sector1Ms": 30095,
+          "sector2Ms": 40891,
+          "sector3Ms": 24553
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 21,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 55,
+        "driverCode": "NOR",
+        "lapDurationMs": 95500,
+        "sectors": {
+          "sector1Ms": 30083,
+          "sector2Ms": 40874,
+          "sector3Ms": 24543
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 22,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 56,
+        "driverCode": "NOR",
+        "lapDurationMs": 95626,
+        "sectors": {
+          "sector1Ms": 30122,
+          "sector2Ms": 40928,
+          "sector3Ms": 24576
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 23,
+        "flagStatus": "GREEN"
+      },
+      {
+        "lapNumber": 57,
+        "driverCode": "NOR",
+        "lapDurationMs": 95838,
+        "sectors": {
+          "sector1Ms": 30189,
+          "sector2Ms": 41019,
+          "sector3Ms": 24630
+        },
+        "isPitInLap": false,
+        "isPitOutLap": false,
+        "compound": "HARD",
+        "tyreAgeLaps": 24,
+        "flagStatus": "GREEN"
+      }
+    ]
+  }
+}

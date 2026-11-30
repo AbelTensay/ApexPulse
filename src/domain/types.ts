@@ -1,0 +1,72 @@
+export type Milliseconds = number
+export type LapNumber = number
+export type DriverCode = string
+
+export type TyreCompound = 'SOFT' | 'MEDIUM' | 'HARD' | 'INTERMEDIATE' | 'WET' | 'UNKNOWN'
+export type FlagStatus = 'GREEN' | 'YELLOW' | 'SC' | 'VSC' | 'RED'
+
+export interface DriverInfo {
+  code: DriverCode
+  number: number
+  name: string
+  team: string
+  teamColor: string // hex code, e.g. '#3671C6'
+}
+
+export interface SectorTimes {
+  sector1Ms: Milliseconds | null
+  sector2Ms: Milliseconds | null
+  sector3Ms: Milliseconds | null
+}
+
+export interface RawLap {
+  lapNumber: LapNumber
+  driverCode: DriverCode
+  lapDurationMs: Milliseconds | null
+  sectors: SectorTimes
+  isPitInLap: boolean
+  isPitOutLap: boolean
+  compound: TyreCompound
+  tyreAgeLaps: number
+  flagStatus: FlagStatus
+}
+
+export interface SessionMetadata {
+  sessionKey: string
+  sessionName: string
+  circuitName: string
+  year: number
+  totalLaps: number
+  drivers: DriverInfo[]
+  sourceAttribution: string
+}
+
+export interface SessionData {
+  metadata: SessionMetadata
+  laps: Record<DriverCode, RawLap[]>
+}
+
+export interface ComparisonLapRow {
+  lapNumber: LapNumber
+  driverALap: RawLap | null
+  driverBLap: RawLap | null
+  driverADurationMs: Milliseconds | null
+  driverBDurationMs: Milliseconds | null
+  formattedTimeA: string
+  formattedTimeB: string
+  deltaMs: Milliseconds | null // (Driver B time) - (Driver A time)
+  formattedDelta: string
+  fasterDriver: 'A' | 'B' | 'TIED' | null
+  isCleanComparison: boolean
+  cumulativeDeltaMs: Milliseconds | null
+}
+
+export interface SessionComparisonResult {
+  driverA: DriverInfo
+  driverB: DriverInfo
+  rows: ComparisonLapRow[]
+  fastestLapA: { lapNumber: LapNumber; durationMs: Milliseconds } | null
+  fastestLapB: { lapNumber: LapNumber; durationMs: Milliseconds } | null
+  cleanLapsCount: number
+  avgCleanDeltaMs: Milliseconds | null
+}
