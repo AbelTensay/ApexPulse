@@ -9,6 +9,7 @@ interface StintTimelineProps {
   stintsA: StintSummary[]
   stintsB: StintSummary[]
   totalLaps: number
+  onSelectStint?: (stint: StintSummary, driver: DriverInfo) => void
 }
 
 export const StintTimeline: React.FC<StintTimelineProps> = ({
@@ -17,6 +18,7 @@ export const StintTimeline: React.FC<StintTimelineProps> = ({
   stintsA,
   stintsB,
   totalLaps,
+  onSelectStint,
 }) => {
   const renderStintBar = (stints: StintSummary[], driver: DriverInfo) => {
     return (
@@ -26,29 +28,34 @@ export const StintTimeline: React.FC<StintTimelineProps> = ({
             <span className="w-2.5 h-2.5 rounded-sm inline-block" style={{ backgroundColor: driver.teamColor }} />
             {driver.name} ({driver.code})
           </span>
-          <span className="text-zinc-500 font-mono text-[11px]">{stints.length} Stints</span>
+          <span className="text-slate-400 font-mono text-[11px]">
+            {stints.length} Stints {onSelectStint ? '• Click a stint to filter' : ''}
+          </span>
         </div>
 
         {/* Proportional Stint Track */}
-        <div className="w-full h-8 bg-zinc-950 rounded-lg p-1 border border-zinc-800 flex gap-1 relative overflow-hidden">
+        <div className="w-full h-8 bg-slate-950/80 rounded-lg p-1 border border-sky-500/20 flex gap-1 relative overflow-hidden">
           {stints.map((stint) => {
             const widthPct = (stint.totalLaps / totalLaps) * 100
             const compoundColor = getCompoundColor(stint.compound)
 
             return (
-              <div
+              <button
+                type="button"
                 key={stint.stintNumber}
+                onClick={() => onSelectStint?.(stint, driver)}
                 style={{
                   width: `${widthPct}%`,
                   borderColor: compoundColor,
                 }}
-                className="h-full rounded relative group flex items-center justify-center border-l-2 bg-zinc-800/80 hover:bg-zinc-700/80 transition-colors cursor-pointer"
-                title={`${driver.code} Stint ${stint.stintNumber}: ${stint.compound} (L${stint.startLap} - L${stint.endLap})`}
+                className="h-full rounded relative group flex items-center justify-center border-l-2 bg-slate-800/80 hover:bg-sky-500/20 transition-colors cursor-pointer focus:outline-none focus:ring-1 focus:ring-sky-400"
+                title={`Click to filter: ${driver.code} Stint ${stint.stintNumber} (${stint.compound}, L${stint.startLap}–L${stint.endLap})`}
+                aria-label={`Filter to ${driver.code} Stint ${stint.stintNumber} ${stint.compound} laps ${stint.startLap} to ${stint.endLap}`}
               >
-                <span className="text-[10px] font-bold tracking-tight text-zinc-200 uppercase truncate px-1">
-                  {stint.compound[0]} <span className="font-mono text-[9px] text-zinc-400">({stint.totalLaps}L)</span>
+                <span className="text-[10px] font-bold tracking-tight text-slate-200 uppercase truncate px-1">
+                  {stint.compound[0]} <span className="font-mono text-[9px] text-slate-400">({stint.totalLaps}L)</span>
                 </span>
-              </div>
+              </button>
             )
           })}
         </div>
@@ -104,10 +111,13 @@ export const StintTimeline: React.FC<StintTimelineProps> = ({
                     </span>
                   </div>
 
-                  <div className="flex justify-between items-center text-zinc-400 pt-1 border-t border-zinc-800/60 mt-1">
+                  <div
+                    className="flex justify-between items-center text-zinc-400 pt-1 border-t border-zinc-800/60 mt-1"
+                    title="Estimated via Ordinary Least Squares (OLS) linear regression on clean green-flag laps; does not separate fuel-burn effect."
+                  >
                     <span className="flex items-center gap-1">
                       <TrendingUp className="w-3 h-3 text-zinc-500" />
-                      Tyre Deg Rate:
+                      Est. Deg (OLS):
                     </span>
                     <span
                       className={`font-mono font-bold ${

@@ -136,6 +136,9 @@ export class MultiSessionRepository implements SessionRepository {
         year: race.year,
         totalLaps: race.totalLaps,
         sourceAttribution: 'Sample Telemetry Archive (2023–2026 Full 22-Driver Grid)',
+        retrievedAt: '2026-12-01',
+        dataQualityNote:
+          'Deterministic sample lap & sector dataset modeled for offline reliability; tyre degradation slopes are linear estimates.',
         drivers: MultiSessionRepository.DRIVERS,
       },
       laps,

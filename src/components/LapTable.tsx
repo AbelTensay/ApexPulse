@@ -7,42 +7,72 @@ interface LapTableProps {
   rows: ComparisonLapRow[]
   driverA: DriverInfo
   driverB: DriverInfo
+  hideLocalFilter?: boolean
+  onResetFilters?: () => void
 }
 
-export const LapTable: React.FC<LapTableProps> = ({ rows, driverA, driverB }) => {
+export const LapTable: React.FC<LapTableProps> = ({
+  rows,
+  driverA,
+  driverB,
+  hideLocalFilter = false,
+  onResetFilters,
+}) => {
   const [onlyCleanLaps, setOnlyCleanLaps] = useState(false)
 
-  const displayedRows = onlyCleanLaps ? rows.filter((r) => r.isCleanComparison) : rows
+  const displayedRows =
+    !hideLocalFilter && onlyCleanLaps ? rows.filter((r) => r.isCleanComparison) : rows
 
   return (
     <div className="glass-panel rounded-2xl overflow-hidden shadow-2xl mt-6">
       {/* Table Toolbar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 px-6 py-4 border-b border-white/5 bg-zinc-950/40">
+      <div className="flex flex-wrap items-center justify-between gap-3 px-6 py-4 border-b border-sky-500/20 bg-slate-950/50">
         <div>
           <h3 className="text-sm font-bold text-zinc-100 uppercase tracking-wider flex items-center gap-2">
             Lap-by-Lap Telemetry Breakdown
-            <span className="text-xs font-normal text-zinc-400">({displayedRows.length} laps shown)</span>
+            <span className="text-xs font-normal text-slate-400">({displayedRows.length} laps shown)</span>
           </h3>
-          <p className="text-[11px] text-zinc-400 mt-0.5">
+          <p className="text-[11px] text-slate-400 mt-0.5">
             Side-by-side lap times, Pirelli tyre age (L = laps on set), and delta differential.
           </p>
         </div>
 
-        <div className="flex items-center gap-2">
-          <label className="flex items-center gap-2 text-xs text-zinc-300 cursor-pointer select-none bg-zinc-800/80 px-3 py-1.5 rounded-xl border border-white/10 hover:border-white/20 transition-colors">
-            <Filter className="w-3.5 h-3.5 text-zinc-400" />
-            <span>Clean racing pace only</span>
-            <input
-              type="checkbox"
-              checked={onlyCleanLaps}
-              onChange={(e) => setOnlyCleanLaps(e.target.checked)}
-              className="rounded bg-zinc-700 border-zinc-600 text-red-500 focus:ring-0 cursor-pointer"
-            />
-          </label>
-        </div>
+        {!hideLocalFilter && (
+          <div className="flex items-center gap-2">
+            <label className="flex items-center gap-2 text-xs text-zinc-300 cursor-pointer select-none bg-slate-900/80 px-3 py-1.5 rounded-xl border border-sky-500/20 hover:border-sky-400/40 transition-colors">
+              <Filter className="w-3.5 h-3.5 text-slate-400" />
+              <span>Clean racing pace only</span>
+              <input
+                type="checkbox"
+                checked={onlyCleanLaps}
+                onChange={(e) => setOnlyCleanLaps(e.target.checked)}
+                className="rounded bg-slate-800 border-sky-500/30 text-sky-500 focus:ring-0 cursor-pointer"
+              />
+            </label>
+          </div>
+        )}
       </div>
 
-      {/* Table Scroller */}
+      {/* Empty State */}
+      {displayedRows.length === 0 ? (
+        <div className="p-10 text-center space-y-3">
+          <p className="text-sm font-semibold text-slate-200">
+            No laps match the current filter selection.
+          </p>
+          <p className="text-xs text-slate-400">
+            Try widening the lap range, changing the tyre compound, or disabling the clean-pace filter.
+          </p>
+          {onResetFilters && (
+            <button
+              type="button"
+              onClick={onResetFilters}
+              className="px-4 py-2 rounded-xl text-xs font-semibold bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-500/30 transition-colors cursor-pointer"
+            >
+              Reset Filters
+            </button>
+          )}
+        </div>
+      ) : (
       <div className="overflow-x-auto max-h-[460px] overflow-y-auto">
         <table className="w-full text-left text-xs font-sans">
           <thead className="bg-zinc-950 text-zinc-400 uppercase tracking-wider sticky top-0 z-10 border-b border-zinc-800">
@@ -176,6 +206,7 @@ export const LapTable: React.FC<LapTableProps> = ({ rows, driverA, driverB }) =>
           </tbody>
         </table>
       </div>
+      )}
     </div>
   )
 }

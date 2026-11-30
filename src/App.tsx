@@ -1,9 +1,15 @@
-import { useState, useMemo, useEffect } from 'react'
-import type { DriverInfo, SessionData } from '@/domain/types'
+import { useState, useMemo, useEffect, useCallback } from 'react'
+import type { DriverInfo, SessionData, SessionFilterState, StintSummary } from '@/domain/types'
 import { compareDriversLaps } from '@/domain/comparisonEngine'
+import {
+  computeFilteredSummary,
+  filterComparisonRows,
+  validateFilters,
+} from '@/domain/filterEngine'
 import { defaultSessionRepository } from '@/services/sessionRepository'
 import { DriverSelector } from '@/components/DriverSelector'
 import { DriverStatsCard } from '@/components/DriverStatsCard'
+import { FilterBar } from '@/components/FilterBar'
 import { MetricSummary } from '@/components/MetricSummary'
 import { StintTimeline } from '@/components/StintTimeline'
 import { SectorAnalysis } from '@/components/SectorAnalysis'
@@ -12,7 +18,7 @@ import { CumulativeDeltaChart } from '@/components/CumulativeDeltaChart'
 import { LapTable } from '@/components/LapTable'
 import { F1BeginnerGuide } from '@/components/F1BeginnerGuide'
 import { SessionSwitcher } from '@/components/SessionSwitcher'
-import { Activity, CheckCircle2 } from 'lucide-react'
+import { Activity, AlertTriangle, CheckCircle2, RefreshCw } from 'lucide-react'
 
 export function App() {
   const sessions = useMemo(() => defaultSessionRepository.listAvailableSessions(), [])
@@ -21,24 +27,78 @@ export function App() {
   const [driverA, setDriverA] = useState<DriverInfo | null>(null)
   const [driverB, setDriverB] = useState<DriverInfo | null>(null)
   const [loading, setLoading] = useState(true)
+  const [error, setError] = useState<string | null>(null)
+  const [filters, setFilters] = useState<SessionFilterState>({
+    fromLap: 1,
+    toLap: 57,
+    compound: 'ALL',
+    onlyCleanLaps: false,
+    activeStintLabel: null,
+  })
+
+  const fetchAndApplySession = useCallback(async (sessionKey: string) => {
+    try {
+      const data = await defaultSessionRepository.getSession(sessionKey)
+      setSessionData(data)
+      setFilters({
+        fromLap: 1,
+        toLap: data.metadata.totalLaps,
+        compound: 'ALL',
+        onlyCleanLaps: false,
+        activeStintLabel: null,
+      })
+      const [d1, d2] = data.metadata.drivers
+      if (d1 && d2) {
+        setDriverA(d1)
+        setDriverB(d2)
+      }
+      setError(null)
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Failed to load session telemetry.')
+    } finally {
+      setLoading(false)
+    }
+  }, [])
 
   useEffect(() => {
-    async function loadData() {
-      setLoading(true)
-      try {
-        const data = await defaultSessionRepository.getSession(activeSessionKey)
+    let cancelled = false
+    defaultSessionRepository
+      .getSession(activeSessionKey)
+      .then((data) => {
+        if (cancelled) return
         setSessionData(data)
+        setFilters({
+          fromLap: 1,
+          toLap: data.metadata.totalLaps,
+          compound: 'ALL',
+          onlyCleanLaps: false,
+          activeStintLabel: null,
+        })
         const [d1, d2] = data.metadata.drivers
         if (d1 && d2) {
           setDriverA(d1)
           setDriverB(d2)
         }
-      } finally {
-        setLoading(false)
-      }
+        setError(null)
+      })
+      .catch((err) => {
+        if (cancelled) return
+        setError(err instanceof Error ? err.message : 'Failed to load session telemetry.')
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false)
+      })
+
+    return () => {
+      cancelled = true
     }
-    loadData()
   }, [activeSessionKey])
+
+  const handleSelectSession = (key: string) => {
+    setLoading(true)
+    setError(null)
+    setActiveSessionKey(key)
+  }
 
   const comparison = useMemo(() => {
     if (!sessionData || !driverA || !driverB) return null
@@ -55,6 +115,50 @@ export function App() {
     )
   }, [sessionData, driverA, driverB])
 
+  const filterValidation = useMemo(() => {
+    if (!sessionData) return { isValid: true, errorMessage: null }
+    return validateFilters(filters, sessionData.metadata.totalLaps)
+  }, [filters, sessionData])
+
+  const filteredRows = useMemo(() => {
+    if (!comparison || !filterValidation.isValid) return []
+    return filterComparisonRows(comparison.rows, filters)
+  }, [comparison, filterValidation.isValid, filters])
+
+  const synchronizedComparison = useMemo(() => {
+    if (!comparison) return null
+    const summary = computeFilteredSummary(filteredRows)
+    return {
+      ...comparison,
+      rows: filteredRows,
+      cleanLapsCount: summary.cleanLapsCount,
+      avgCleanDeltaMs: summary.avgCleanDeltaMs,
+      fastestLapA: summary.fastestLapA,
+      fastestLapB: summary.fastestLapB,
+    }
+  }, [comparison, filteredRows])
+
+  const handleResetFilters = () => {
+    if (!sessionData) return
+    setFilters({
+      fromLap: 1,
+      toLap: sessionData.metadata.totalLaps,
+      compound: 'ALL',
+      onlyCleanLaps: false,
+      activeStintLabel: null,
+    })
+  }
+
+  const handleSelectStint = (stint: StintSummary, driver: DriverInfo) => {
+    setFilters((prev) => ({
+      ...prev,
+      fromLap: stint.startLap,
+      toLap: stint.endLap,
+      compound: 'ALL',
+      activeStintLabel: `${driver.code} Stint ${stint.stintNumber} (${stint.compound}, L${stint.startLap}–L${stint.endLap})`,
+    }))
+  }
+
   const handleSwapDrivers = () => {
     if (driverA && driverB) {
       setDriverA(driverB)
@@ -62,7 +166,30 @@ export function App() {
     }
   }
 
-  if (loading || !sessionData || !driverA || !driverB || !comparison) {
+  if (error) {
+    return (
+      <div className="min-h-screen bg-[#060e22] flex items-center justify-center p-4 text-slate-200">
+        <div className="glass-panel rounded-2xl p-6 max-w-md w-full text-center space-y-4 border border-rose-500/30">
+          <AlertTriangle className="w-8 h-8 text-rose-400 mx-auto" />
+          <h2 className="text-base font-bold text-white">Unable to Load Session</h2>
+          <p className="text-xs text-slate-400">{error}</p>
+          <button
+            type="button"
+            onClick={() => {
+              setLoading(true)
+              setError(null)
+              fetchAndApplySession(activeSessionKey)
+            }}
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-white text-xs font-bold transition-colors cursor-pointer"
+          >
+            <RefreshCw className="w-3.5 h-3.5" /> Retry
+          </button>
+        </div>
+      </div>
+    )
+  }
+
+  if (loading || !sessionData || !driverA || !driverB || !comparison || !synchronizedComparison) {
     return (
       <div className="min-h-screen bg-[#060e22] flex items-center justify-center text-sky-300">
         <div className="flex items-center gap-3 bg-slate-900/80 p-4 rounded-2xl border border-sky-500/20 backdrop-blur-xl shadow-2xl">
@@ -88,7 +215,7 @@ export function App() {
                   ApexPulse
                 </h1>
                 <span className="px-2 py-0.5 text-[10px] font-bold uppercase rounded-md bg-sky-500/10 text-sky-400 border border-sky-500/30">
-                  Telemetry Lab • 2023–Present
+                  Telemetry Lab • 2023–2026
                 </span>
               </div>
               <p className="text-xs text-slate-400">
@@ -102,7 +229,7 @@ export function App() {
             <SessionSwitcher
               sessions={sessions}
               activeSessionKey={activeSessionKey}
-              onSelectSession={setActiveSessionKey}
+              onSelectSession={handleSelectSession}
             />
 
             <div className="hidden sm:flex items-center gap-2 bg-slate-900/70 border border-sky-500/20 px-3 py-1.5 rounded-xl text-xs backdrop-blur-md">
@@ -134,7 +261,19 @@ export function App() {
           />
         </section>
 
-        {/* Driver Season Stats (2024 / 2025) */}
+        {/* Synchronized Session Filters */}
+        <section aria-label="Session Filters">
+          <FilterBar
+            filters={filters}
+            totalLaps={sessionData.metadata.totalLaps}
+            filteredCount={filteredRows.length}
+            validation={filterValidation}
+            onUpdateFilters={setFilters}
+            onResetFilters={handleResetFilters}
+          />
+        </section>
+
+        {/* Driver Season Stats */}
         <section aria-label="Driver Season Stats">
           <DriverStatsCard
             driverA={driverA}
@@ -142,11 +281,11 @@ export function App() {
           />
         </section>
 
-        {/* High-Level Analytical Summaries */}
+        {/* High-Level Analytical Summaries (Synced to Filters) */}
         <section aria-label="Analytical Metrics">
           <MetricSummary
-            comparison={comparison}
-            totalLaps={sessionData.metadata.totalLaps}
+            comparison={synchronizedComparison}
+            totalLaps={filteredRows.length || sessionData.metadata.totalLaps}
           />
         </section>
 
@@ -158,6 +297,7 @@ export function App() {
             stintsA={comparison.stintsA}
             stintsB={comparison.stintsB}
             totalLaps={sessionData.metadata.totalLaps}
+            onSelectStint={handleSelectStint}
           />
         </section>
 
@@ -170,11 +310,11 @@ export function App() {
           />
         </section>
 
-        {/* Interactive Progression Charts */}
+        {/* Interactive Progression Charts (Synced to Filters) */}
         <div className="grid grid-cols-1 gap-6">
           <section aria-label="Lap Progression Chart">
             <LapChart
-              rows={comparison.rows}
+              rows={filteredRows}
               driverA={driverA}
               driverB={driverB}
             />
@@ -182,19 +322,21 @@ export function App() {
 
           <section aria-label="Cumulative Gap Evolution Chart">
             <CumulativeDeltaChart
-              rows={comparison.rows}
+              rows={filteredRows}
               driverA={driverA}
               driverB={driverB}
             />
           </section>
         </div>
 
-        {/* Tabular Lap-by-Lap Data */}
+        {/* Tabular Lap-by-Lap Data (Synced to Filters + Empty State) */}
         <section aria-label="Lap-by-Lap Data Breakdown">
           <LapTable
-            rows={comparison.rows}
+            rows={filteredRows}
             driverA={driverA}
             driverB={driverB}
+            hideLocalFilter={true}
+            onResetFilters={handleResetFilters}
           />
         </section>
       </main>
@@ -203,8 +345,14 @@ export function App() {
       <footer className="border-t border-sky-500/20 bg-slate-950/70 backdrop-blur-md py-6 px-4 text-center text-xs text-slate-400">
         <div className="max-w-7xl mx-auto space-y-1.5">
           <p>
-            Data Provenance: {sessionData.metadata.sourceAttribution}. Built strictly for post-session engineering analysis.
+            Data Provenance: {sessionData.metadata.sourceAttribution}
+            {sessionData.metadata.retrievedAt ? ` • Retrieved ${sessionData.metadata.retrievedAt}` : ''}.
           </p>
+          {sessionData.metadata.dataQualityNote && (
+            <p className="text-[11px] text-sky-300/80">
+              {sessionData.metadata.dataQualityNote}
+            </p>
+          )}
           <p className="text-[11px] text-slate-500">
             Formula 1 and F1 are registered trademarks of Formula One Licensing B.V. Not associated with or endorsed by Formula One companies.
           </p>

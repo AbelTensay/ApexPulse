@@ -49,6 +49,21 @@ export interface SessionMetadata {
   totalLaps: number
   drivers: DriverInfo[]
   sourceAttribution: string
+  retrievedAt?: string
+  dataQualityNote?: string
+}
+
+export interface SessionFilterState {
+  fromLap: number
+  toLap: number
+  compound: TyreCompound | 'ALL'
+  onlyCleanLaps: boolean
+  activeStintLabel?: string | null
+}
+
+export interface FilterValidationResult {
+  isValid: boolean
+  errorMessage: string | null
 }
 
 export interface SessionData {
