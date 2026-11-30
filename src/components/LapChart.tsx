@@ -147,12 +147,17 @@ export const LapChart: React.FC<LapChartProps> = ({ rows, driverA, driverB }) =>
   }
 
   return (
-    <div className="bg-zinc-900/90 border border-zinc-800 rounded-xl p-4 shadow-md">
+    <div className="glass-panel rounded-2xl p-5 shadow-2xl space-y-2">
       <div className="flex flex-wrap items-center justify-between gap-3 mb-2">
-        <h3 className="text-sm font-semibold text-zinc-100 uppercase tracking-wider flex items-center gap-2">
-          <LineChart className="w-4 h-4 text-red-500" />
-          Pace Evolution & Lap Progression
-        </h3>
+        <div>
+          <h3 className="text-sm font-bold text-zinc-100 uppercase tracking-wider flex items-center gap-2">
+            <LineChart className="w-4 h-4 text-red-500" />
+            Pace Evolution & Lap Progression
+          </h3>
+          <p className="text-[11px] text-zinc-400 mt-0.5">
+            Lower is faster. Compares lap times over the course of the race distance.
+          </p>
+        </div>
 
         <div className="flex items-center gap-3">
           <label className="flex items-center gap-2 text-xs text-zinc-300 cursor-pointer select-none bg-zinc-800/80 px-2.5 py-1.5 rounded-lg border border-zinc-700/60 hover:border-zinc-600 transition-colors">

@@ -9,9 +9,13 @@ import { SectorAnalysis } from '@/components/SectorAnalysis'
 import { LapChart } from '@/components/LapChart'
 import { CumulativeDeltaChart } from '@/components/CumulativeDeltaChart'
 import { LapTable } from '@/components/LapTable'
-import { Activity, Database, CheckCircle2 } from 'lucide-react'
+import { F1BeginnerGuide } from '@/components/F1BeginnerGuide'
+import { SessionSwitcher } from '@/components/SessionSwitcher'
+import { Activity, CheckCircle2 } from 'lucide-react'
 
 export function App() {
+  const sessions = useMemo(() => defaultSessionRepository.listAvailableSessions(), [])
+  const [activeSessionKey, setActiveSessionKey] = useState<string>('9472')
   const [sessionData, setSessionData] = useState<SessionData | null>(null)
   const [driverA, setDriverA] = useState<DriverInfo | null>(null)
   const [driverB, setDriverB] = useState<DriverInfo | null>(null)
@@ -19,8 +23,9 @@ export function App() {
 
   useEffect(() => {
     async function loadData() {
+      setLoading(true)
       try {
-        const data = await defaultSessionRepository.getSession('9472')
+        const data = await defaultSessionRepository.getSession(activeSessionKey)
         setSessionData(data)
         const [d1, d2] = data.metadata.drivers
         if (d1 && d2) {
@@ -32,7 +37,7 @@ export function App() {
       }
     }
     loadData()
-  }, [])
+  }, [activeSessionKey])
 
   const comparison = useMemo(() => {
     if (!sessionData || !driverA || !driverB) return null
@@ -61,25 +66,27 @@ export function App() {
       <div className="min-h-screen bg-zinc-950 flex items-center justify-center text-zinc-400">
         <div className="flex items-center gap-3">
           <Activity className="w-5 h-5 animate-pulse text-red-500" />
-          <span>Loading telemetry workspace...</span>
+          <span className="font-medium">Loading telemetry workspace...</span>
         </div>
       </div>
     )
   }
 
   return (
-    <div className="min-h-screen bg-zinc-950 text-zinc-100 flex flex-col font-sans">
-      {/* Top Navigation Bar */}
-      <header className="border-b border-zinc-800 bg-zinc-900/60 backdrop-blur sticky top-0 z-30 px-4 lg:px-8 py-3">
+    <div className="min-h-screen bg-zinc-950 text-zinc-100 flex flex-col font-sans selection:bg-red-500 selection:text-white">
+      {/* Top Glassmorphic Navigation Bar */}
+      <header className="border-b border-white/10 bg-zinc-950/70 backdrop-blur-2xl sticky top-0 z-30 px-4 lg:px-8 py-3.5 shadow-2xl">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-lg bg-red-600 flex items-center justify-center font-black italic tracking-tighter text-white shadow-lg shadow-red-600/30">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-red-500 to-rose-700 flex items-center justify-center font-black italic tracking-tighter text-white shadow-lg shadow-red-500/30 border border-white/20">
               AP
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <h1 className="text-lg font-bold tracking-tight text-white">ApexPulse</h1>
-                <span className="px-2 py-0.5 text-[10px] font-bold uppercase rounded bg-zinc-800 text-zinc-400 border border-zinc-700">
+                <h1 className="text-xl font-black tracking-tight text-white flex items-center gap-2">
+                  ApexPulse
+                </h1>
+                <span className="px-2 py-0.5 text-[10px] font-bold uppercase rounded-md bg-red-500/10 text-red-400 border border-red-500/20">
                   Telemetry Lab
                 </span>
               </div>
@@ -89,21 +96,31 @@ export function App() {
             </div>
           </div>
 
-          {/* Session Indicator Badge */}
-          <div className="flex items-center gap-2 bg-zinc-900 border border-zinc-800 px-3 py-1.5 rounded-lg text-xs">
-            <Database className="w-3.5 h-3.5 text-zinc-400" />
-            <span className="text-zinc-300 font-semibold">{sessionData.metadata.sessionName}</span>
-            <span className="text-zinc-600">•</span>
-            <span className="text-zinc-400">{sessionData.metadata.circuitName}</span>
-            <span className="inline-flex items-center gap-1 text-emerald-400 bg-emerald-950/60 border border-emerald-800/60 px-1.5 py-0.5 rounded text-[10px] font-medium ml-2">
-              <CheckCircle2 className="w-3 h-3" /> Completed
-            </span>
+          {/* Session Switcher & Status Badge */}
+          <div className="flex flex-wrap items-center gap-3">
+            <SessionSwitcher
+              sessions={sessions}
+              activeSessionKey={activeSessionKey}
+              onSelectSession={setActiveSessionKey}
+            />
+
+            <div className="hidden sm:flex items-center gap-2 bg-zinc-900/60 border border-white/10 px-3 py-1.5 rounded-xl text-xs backdrop-blur-md">
+              <span className="text-zinc-400">{sessionData.metadata.circuitName}</span>
+              <span className="inline-flex items-center gap-1 text-emerald-400 bg-emerald-950/60 border border-emerald-800/60 px-2 py-0.5 rounded-md text-[10px] font-bold">
+                <CheckCircle2 className="w-3 h-3" /> Completed
+              </span>
+            </div>
           </div>
         </div>
       </header>
 
       {/* Main Workspace */}
       <main className="flex-1 max-w-7xl w-full mx-auto p-4 lg:p-8 space-y-6">
+        {/* Beginner-Friendly F1 Field Guide */}
+        <section aria-label="Formula 1 Guide">
+          <F1BeginnerGuide />
+        </section>
+
         {/* Driver Selection Matrix */}
         <section aria-label="Driver Selection">
           <DriverSelector
@@ -174,8 +191,8 @@ export function App() {
       </main>
 
       {/* Footer & Provenance Disclaimer */}
-      <footer className="border-t border-zinc-800 bg-zinc-950 py-6 px-4 text-center text-xs text-zinc-500">
-        <div className="max-w-7xl mx-auto space-y-1">
+      <footer className="border-t border-white/5 bg-zinc-950/80 backdrop-blur-md py-6 px-4 text-center text-xs text-zinc-500">
+        <div className="max-w-7xl mx-auto space-y-1.5">
           <p>
             Data Provenance: {sessionData.metadata.sourceAttribution}. Built strictly for post-session engineering analysis.
           </p>

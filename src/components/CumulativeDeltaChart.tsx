@@ -143,14 +143,19 @@ export const CumulativeDeltaChart: React.FC<CumulativeDeltaChartProps> = ({
   }
 
   return (
-    <div className="bg-zinc-900/90 border border-zinc-800 rounded-xl p-4 shadow-md">
+    <div className="glass-panel rounded-2xl p-5 shadow-2xl space-y-2">
       <div className="flex flex-wrap items-center justify-between gap-3 mb-2">
-        <h3 className="text-sm font-semibold text-zinc-100 uppercase tracking-wider flex items-center gap-2">
-          <Activity className="w-4 h-4 text-sky-400" />
-          Cumulative Gap Evolution ({driverB.code} vs {driverA.code})
-        </h3>
-        <span className="text-xs text-zinc-400">
-          Values &gt; 0 indicate <strong className="text-zinc-200">{driverA.code}</strong> leads by +s
+        <div>
+          <h3 className="text-sm font-bold text-zinc-100 uppercase tracking-wider flex items-center gap-2">
+            <Activity className="w-4 h-4 text-sky-400" />
+            Cumulative Gap Evolution ({driverB.code} vs {driverA.code})
+          </h3>
+          <p className="text-[11px] text-zinc-400 mt-0.5">
+            Shows how the time gap grew or shrank lap-by-lap relative to the baseline car.
+          </p>
+        </div>
+        <span className="text-xs text-zinc-300 font-mono bg-zinc-800/80 px-2.5 py-1 rounded-lg border border-white/5">
+          &gt; 0 = <strong className="text-sky-300">{driverA.code}</strong> leading by +s
         </span>
       </div>
 

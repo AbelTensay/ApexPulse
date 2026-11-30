@@ -131,14 +131,21 @@ export const StintTimeline: React.FC<StintTimelineProps> = ({
   }
 
   return (
-    <div className="bg-zinc-900/90 border border-zinc-800 rounded-xl p-5 shadow-md space-y-6">
+    <div className="glass-panel rounded-2xl p-6 shadow-2xl space-y-6">
       {/* Section Header */}
-      <div className="flex items-center justify-between border-b border-zinc-800 pb-3">
-        <h3 className="text-sm font-semibold text-zinc-100 uppercase tracking-wider flex items-center gap-2">
-          <GitCommit className="w-4 h-4 text-amber-500" />
-          Tyre Strategy Timeline & Stint Degradation
-        </h3>
-        <span className="text-xs text-zinc-400 font-mono">Race Distance: {totalLaps} Laps</span>
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/5 pb-3">
+        <div>
+          <h3 className="text-sm font-bold text-zinc-100 uppercase tracking-wider flex items-center gap-2">
+            <GitCommit className="w-4 h-4 text-amber-500" />
+            Tyre Strategy Timeline & Stint Degradation
+          </h3>
+          <p className="text-[11px] text-zinc-400 mt-0.5">
+            Pirelli compound stints and linear regression degradation rate (ms lost per lap as rubber wears).
+          </p>
+        </div>
+        <span className="text-xs text-zinc-400 font-mono bg-zinc-800/80 px-2.5 py-1 rounded-lg border border-white/5">
+          Race Distance: {totalLaps} Laps
+        </span>
       </div>
 
       {/* Proportional Strategy Bars */}

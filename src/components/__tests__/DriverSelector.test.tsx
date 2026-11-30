@@ -26,8 +26,8 @@ describe('DriverSelector Component', () => {
       />,
     )
 
-    expect(screen.getByText(/Driver A/i)).toBeInTheDocument()
-    expect(screen.getByText(/Driver B/i)).toBeInTheDocument()
+    expect(screen.getByText(/Baseline Benchmark/i)).toBeInTheDocument()
+    expect(screen.getByText(/Comparison Opponent/i)).toBeInTheDocument()
   })
 
   it('triggers swap callback when swap button clicked', () => {

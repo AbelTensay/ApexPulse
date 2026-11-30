@@ -105,13 +105,18 @@ export const SectorAnalysis: React.FC<SectorAnalysisProps> = ({
   ]
 
   return (
-    <div className="bg-zinc-900/90 border border-zinc-800 rounded-xl p-5 shadow-md space-y-6">
+    <div className="glass-panel rounded-2xl p-6 shadow-2xl space-y-6">
       {/* Header */}
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-800 pb-3">
-        <h3 className="text-sm font-semibold text-zinc-100 uppercase tracking-wider flex items-center gap-2">
-          <Compass className="w-4 h-4 text-purple-400" />
-          Sector Breakdown & Theoretical Ultimate Pace
-        </h3>
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/5 pb-3">
+        <div>
+          <h3 className="text-sm font-bold text-zinc-100 uppercase tracking-wider flex items-center gap-2">
+            <Compass className="w-4 h-4 text-purple-400" />
+            Sector Breakdown & Theoretical Ultimate Pace
+          </h3>
+          <p className="text-[11px] text-zinc-400 mt-0.5">
+            Personal best sectors, purple session benchmarks, and hypothetical perfect lap times.
+          </p>
+        </div>
 
         {overallTheoreticalBestMs && (
           <div className="flex items-center gap-2 bg-purple-950/60 border border-purple-800/60 px-3 py-1 rounded-lg text-xs">

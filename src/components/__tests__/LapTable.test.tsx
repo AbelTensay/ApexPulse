@@ -89,7 +89,7 @@ describe('LapTable Component', () => {
     expect(screen.getByText('(2 laps shown)')).toBeInTheDocument()
 
     // Toggle clean laps only
-    const checkbox = screen.getByRole('checkbox', { name: /clean pace only/i })
+    const checkbox = screen.getByRole('checkbox', { name: /clean racing pace only/i })
     fireEvent.click(checkbox)
 
     // Now pit lap should be filtered out

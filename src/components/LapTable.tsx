@@ -15,18 +15,23 @@ export const LapTable: React.FC<LapTableProps> = ({ rows, driverA, driverB }) =>
   const displayedRows = onlyCleanLaps ? rows.filter((r) => r.isCleanComparison) : rows
 
   return (
-    <div className="bg-zinc-900/90 border border-zinc-800 rounded-xl overflow-hidden shadow-md mt-6">
+    <div className="glass-panel rounded-2xl overflow-hidden shadow-2xl mt-6">
       {/* Table Toolbar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 border-b border-zinc-800 bg-zinc-900">
-        <h3 className="text-sm font-semibold text-zinc-100 uppercase tracking-wider flex items-center gap-2">
-          Lap-by-Lap Data Table
-          <span className="text-xs font-normal text-zinc-400">({displayedRows.length} laps shown)</span>
-        </h3>
+      <div className="flex flex-wrap items-center justify-between gap-3 px-6 py-4 border-b border-white/5 bg-zinc-950/40">
+        <div>
+          <h3 className="text-sm font-bold text-zinc-100 uppercase tracking-wider flex items-center gap-2">
+            Lap-by-Lap Telemetry Breakdown
+            <span className="text-xs font-normal text-zinc-400">({displayedRows.length} laps shown)</span>
+          </h3>
+          <p className="text-[11px] text-zinc-400 mt-0.5">
+            Side-by-side lap times, Pirelli tyre age (L = laps on set), and delta differential.
+          </p>
+        </div>
 
         <div className="flex items-center gap-2">
-          <label className="flex items-center gap-2 text-xs text-zinc-300 cursor-pointer select-none bg-zinc-800/80 px-2.5 py-1.5 rounded-lg border border-zinc-700/60 hover:border-zinc-600 transition-colors">
+          <label className="flex items-center gap-2 text-xs text-zinc-300 cursor-pointer select-none bg-zinc-800/80 px-3 py-1.5 rounded-xl border border-white/10 hover:border-white/20 transition-colors">
             <Filter className="w-3.5 h-3.5 text-zinc-400" />
-            <span>Clean pace only (exclude pit laps)</span>
+            <span>Clean racing pace only</span>
             <input
               type="checkbox"
               checked={onlyCleanLaps}

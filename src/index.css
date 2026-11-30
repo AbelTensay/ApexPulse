@@ -4,5 +4,26 @@
   body {
     @apply bg-zinc-950 text-zinc-100 antialiased font-sans selection:bg-red-500 selection:text-white;
     min-height: 100vh;
+    background-image: 
+      radial-gradient(circle at 15% 10%, rgba(239, 68, 68, 0.08) 0%, transparent 40%),
+      radial-gradient(circle at 85% 15%, rgba(56, 189, 248, 0.06) 0%, transparent 45%),
+      radial-gradient(circle at 50% 80%, rgba(168, 85, 247, 0.05) 0%, transparent 50%);
+    background-attachment: fixed;
   }
+}
+
+/* Glassmorphism helpers */
+.glass-panel {
+  background: rgba(24, 24, 27, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-panel-subtle {
+  background: rgba(18, 18, 20, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
 }
