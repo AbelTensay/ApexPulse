@@ -1,0 +1,157 @@
+import React from 'react'
+import type { DriverInfo, StintSummary } from '@/domain/types'
+import { formatLapTime, getCompoundColor } from '@/domain/formatters'
+import { TrendingUp, GitCommit } from 'lucide-react'
+
+interface StintTimelineProps {
+  driverA: DriverInfo
+  driverB: DriverInfo
+  stintsA: StintSummary[]
+  stintsB: StintSummary[]
+  totalLaps: number
+}
+
+export const StintTimeline: React.FC<StintTimelineProps> = ({
+  driverA,
+  driverB,
+  stintsA,
+  stintsB,
+  totalLaps,
+}) => {
+  const renderStintBar = (stints: StintSummary[], driver: DriverInfo) => {
+    return (
+      <div className="space-y-1.5">
+        <div className="flex items-center justify-between text-xs">
+          <span className="font-semibold flex items-center gap-1.5" style={{ color: driver.teamColor }}>
+            <span className="w-2.5 h-2.5 rounded-sm inline-block" style={{ backgroundColor: driver.teamColor }} />
+            {driver.name} ({driver.code})
+          </span>
+          <span className="text-zinc-500 font-mono text-[11px]">{stints.length} Stints</span>
+        </div>
+
+        {/* Proportional Stint Track */}
+        <div className="w-full h-8 bg-zinc-950 rounded-lg p-1 border border-zinc-800 flex gap-1 relative overflow-hidden">
+          {stints.map((stint) => {
+            const widthPct = (stint.totalLaps / totalLaps) * 100
+            const compoundColor = getCompoundColor(stint.compound)
+
+            return (
+              <div
+                key={stint.stintNumber}
+                style={{
+                  width: `${widthPct}%`,
+                  borderColor: compoundColor,
+                }}
+                className="h-full rounded relative group flex items-center justify-center border-l-2 bg-zinc-800/80 hover:bg-zinc-700/80 transition-colors cursor-pointer"
+                title={`${driver.code} Stint ${stint.stintNumber}: ${stint.compound} (L${stint.startLap} - L${stint.endLap})`}
+              >
+                <span className="text-[10px] font-bold tracking-tight text-zinc-200 uppercase truncate px-1">
+                  {stint.compound[0]} <span className="font-mono text-[9px] text-zinc-400">({stint.totalLaps}L)</span>
+                </span>
+              </div>
+            )
+          })}
+        </div>
+      </div>
+    )
+  }
+
+  const renderStintCards = (stints: StintSummary[], driver: DriverInfo) => {
+    return (
+      <div className="space-y-2">
+        <h4 className="text-xs font-semibold uppercase tracking-wider text-zinc-400 flex items-center gap-1.5">
+          <span className="w-2 h-2 rounded-full" style={{ backgroundColor: driver.teamColor }} />
+          {driver.code} Stint Pace & Tyre Degradation
+        </h4>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
+          {stints.map((stint) => {
+            const compoundColor = getCompoundColor(stint.compound)
+            const deg = stint.degradationSlopeMsPerLap
+
+            return (
+              <div
+                key={stint.stintNumber}
+                className="bg-zinc-950/80 border border-zinc-800/80 rounded-lg p-3 hover:border-zinc-700 transition-colors"
+              >
+                <div className="flex items-center justify-between mb-2">
+                  <div className="flex items-center gap-1.5">
+                    <span
+                      className="w-2.5 h-2.5 rounded-full"
+                      style={{ backgroundColor: compoundColor }}
+                    />
+                    <span className="text-xs font-bold text-zinc-200">
+                      Stint {stint.stintNumber} ({stint.compound})
+                    </span>
+                  </div>
+                  <span className="text-[10px] font-mono text-zinc-400 bg-zinc-800 px-1.5 py-0.5 rounded">
+                    L{stint.startLap}–L{stint.endLap} ({stint.totalLaps} laps)
+                  </span>
+                </div>
+
+                <div className="space-y-1 text-xs">
+                  <div className="flex justify-between text-zinc-400">
+                    <span>Avg Clean Pace:</span>
+                    <span className="font-mono font-bold text-zinc-200">
+                      {formatLapTime(stint.avgCleanPaceMs)}
+                    </span>
+                  </div>
+
+                  <div className="flex justify-between text-zinc-400">
+                    <span>Best Stint Lap:</span>
+                    <span className="font-mono text-zinc-300">
+                      {formatLapTime(stint.fastestLapMs)}
+                    </span>
+                  </div>
+
+                  <div className="flex justify-between items-center text-zinc-400 pt-1 border-t border-zinc-800/60 mt-1">
+                    <span className="flex items-center gap-1">
+                      <TrendingUp className="w-3 h-3 text-zinc-500" />
+                      Tyre Deg Rate:
+                    </span>
+                    <span
+                      className={`font-mono font-bold ${
+                        deg === null
+                          ? 'text-zinc-500'
+                          : deg > 0
+                          ? 'text-rose-400'
+                          : 'text-emerald-400'
+                      }`}
+                    >
+                      {deg !== null ? `${deg > 0 ? '+' : ''}${deg} ms/lap` : '—'}
+                    </span>
+                  </div>
+                </div>
+              </div>
+            )
+          })}
+        </div>
+      </div>
+    )
+  }
+
+  return (
+    <div className="bg-zinc-900/90 border border-zinc-800 rounded-xl p-5 shadow-md space-y-6">
+      {/* Section Header */}
+      <div className="flex items-center justify-between border-b border-zinc-800 pb-3">
+        <h3 className="text-sm font-semibold text-zinc-100 uppercase tracking-wider flex items-center gap-2">
+          <GitCommit className="w-4 h-4 text-amber-500" />
+          Tyre Strategy Timeline & Stint Degradation
+        </h3>
+        <span className="text-xs text-zinc-400 font-mono">Race Distance: {totalLaps} Laps</span>
+      </div>
+
+      {/* Proportional Strategy Bars */}
+      <div className="space-y-4">
+        {renderStintBar(stintsA, driverA)}
+        {renderStintBar(stintsB, driverB)}
+      </div>
+
+      {/* Stint Degradation Cards Breakdown */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 pt-2">
+        {renderStintCards(stintsA, driverA)}
+        {renderStintCards(stintsB, driverB)}
+      </div>
+    </div>
+  )
+}

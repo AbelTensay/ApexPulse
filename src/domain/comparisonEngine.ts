@@ -7,6 +7,7 @@ import type {
   SessionComparisonResult,
 } from './types'
 import { formatDelta, formatLapTime } from './formatters'
+import { extractDriverStints } from './stintEngine'
 
 export function compareDriversLaps(
   driverA: DriverInfo,
@@ -105,6 +106,9 @@ export function compareDriversLaps(
 
   const avgCleanDeltaMs = cleanLapsCount > 0 ? Math.round(cleanDeltaSum / cleanLapsCount) : null
 
+  const stintsA = extractDriverStints(driverA.code, lapsA)
+  const stintsB = extractDriverStints(driverB.code, lapsB)
+
   return {
     driverA,
     driverB,
@@ -113,5 +117,7 @@ export function compareDriversLaps(
     fastestLapB,
     cleanLapsCount,
     avgCleanDeltaMs,
+    stintsA,
+    stintsB,
   }
 }

@@ -4,7 +4,9 @@ import { compareDriversLaps } from '@/domain/comparisonEngine'
 import { defaultSessionRepository } from '@/services/sessionRepository'
 import { DriverSelector } from '@/components/DriverSelector'
 import { MetricSummary } from '@/components/MetricSummary'
+import { StintTimeline } from '@/components/StintTimeline'
 import { LapChart } from '@/components/LapChart'
+import { CumulativeDeltaChart } from '@/components/CumulativeDeltaChart'
 import { LapTable } from '@/components/LapTable'
 import { Activity, Database, CheckCircle2 } from 'lucide-react'
 
@@ -121,14 +123,35 @@ export function App() {
           />
         </section>
 
-        {/* Interactive Comparison Chart */}
-        <section aria-label="Lap Progression Chart">
-          <LapChart
-            rows={comparison.rows}
+        {/* Tyre Strategy & Degradation Timeline (Phase 2) */}
+        <section aria-label="Tyre Strategy and Degradation">
+          <StintTimeline
             driverA={driverA}
             driverB={driverB}
+            stintsA={comparison.stintsA}
+            stintsB={comparison.stintsB}
+            totalLaps={sessionData.metadata.totalLaps}
           />
         </section>
+
+        {/* Interactive Progression Charts */}
+        <div className="grid grid-cols-1 gap-6">
+          <section aria-label="Lap Progression Chart">
+            <LapChart
+              rows={comparison.rows}
+              driverA={driverA}
+              driverB={driverB}
+            />
+          </section>
+
+          <section aria-label="Cumulative Gap Evolution Chart">
+            <CumulativeDeltaChart
+              rows={comparison.rows}
+              driverA={driverA}
+              driverB={driverB}
+            />
+          </section>
+        </div>
 
         {/* Tabular Lap-by-Lap Data */}
         <section aria-label="Lap-by-Lap Data Breakdown">

@@ -61,6 +61,19 @@ export interface ComparisonLapRow {
   cumulativeDeltaMs: Milliseconds | null
 }
 
+export interface StintSummary {
+  stintNumber: number
+  driverCode: DriverCode
+  compound: TyreCompound
+  startLap: LapNumber
+  endLap: LapNumber
+  totalLaps: number
+  cleanLapsCount: number
+  avgCleanPaceMs: Milliseconds | null
+  degradationSlopeMsPerLap: number | null // linear regression slope: positive means lap times got slower
+  fastestLapMs: Milliseconds | null
+}
+
 export interface SessionComparisonResult {
   driverA: DriverInfo
   driverB: DriverInfo
@@ -69,4 +82,6 @@ export interface SessionComparisonResult {
   fastestLapB: { lapNumber: LapNumber; durationMs: Milliseconds } | null
   cleanLapsCount: number
   avgCleanDeltaMs: Milliseconds | null
+  stintsA: StintSummary[]
+  stintsB: StintSummary[]
 }

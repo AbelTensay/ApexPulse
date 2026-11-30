@@ -17,7 +17,16 @@
 - [x] **Pure Comparison Engine:** `compareDriversLaps()` computes head-to-head lap deltas ($T_B - T_A$), identifies faster drivers, filters pit in/out outliers, and tracks running cumulative time gap.
 - [x] **Interactive Lap Comparison Chart:** High-performance Apache ECharts canvas rendering with dark motorsport theme, custom interactive tooltip with F1 delta breakdown, and zoom controls.
 - [x] **Lap-by-Lap Data Table:** Side-by-side lap telemetry, official Pirelli tyre compound indicators, stint age tracking, and quick toggle to filter clean racing pace.
-- [x] **100% Test Coverage on Domain Core:** 18 passing Vitest unit tests covering arithmetic edge cases, missing telemetry, pit lap exclusions, and component interactions.
+- [x] **100% Test Coverage on Domain Core:** 23 passing Vitest unit tests covering arithmetic edge cases, missing telemetry, pit lap exclusions, and component interactions.
+
+---
+
+## ⚡ Phase 2 Stint Dynamics & Degradation (Completed)
+
+- [x] **Stint Segmentation Engine:** Pure analytical logic (`src/domain/stintEngine.ts`) automatically detecting pit stops, out laps, compound changes, and lap ranges.
+- [x] **OLS Linear Regression Tyre Degradation:** Calculates degradation slopes ($\text{ms/lap}$) per tyre compound to quantify stint tyre life drop-off.
+- [x] **Proportional Tyre Strategy Timeline:** Visual multi-stint timeline comparing both drivers' pit strategies across the total race distance.
+- [x] **Cumulative Delta Gap Evolution Chart:** Continuous ECharts visual tracking of the live race gap with zero-baseline reference to observe where race advantage was gained or lost.
 
 ---
 
