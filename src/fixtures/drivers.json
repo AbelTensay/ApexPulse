@@ -1,0 +1,334 @@
+{
+  "drivers": [
+    {
+      "code": "VER",
+      "number": 1,
+      "name": "Max Verstappen",
+      "team": "Red Bull Racing",
+      "teamColor": "#3671C6",
+      "stats": {
+        "standing": 1,
+        "points": 437,
+        "wins": 9,
+        "podiums": 14,
+        "poles": 8,
+        "fastestLaps": 3
+      }
+    },
+    {
+      "code": "NOR",
+      "number": 4,
+      "name": "Lando Norris",
+      "team": "McLaren",
+      "teamColor": "#FF8000",
+      "stats": {
+        "standing": 2,
+        "points": 374,
+        "wins": 3,
+        "podiums": 12,
+        "poles": 8,
+        "fastestLaps": 4
+      }
+    },
+    {
+      "code": "LEC",
+      "number": 16,
+      "name": "Charles Leclerc",
+      "team": "Ferrari",
+      "teamColor": "#E80020",
+      "stats": {
+        "standing": 3,
+        "points": 356,
+        "wins": 3,
+        "podiums": 13,
+        "poles": 3,
+        "fastestLaps": 3
+      }
+    },
+    {
+      "code": "PIA",
+      "number": 81,
+      "name": "Oscar Piastri",
+      "team": "McLaren",
+      "teamColor": "#FF8000",
+      "stats": {
+        "standing": 4,
+        "points": 292,
+        "wins": 2,
+        "podiums": 7,
+        "poles": 0,
+        "fastestLaps": 1
+      }
+    },
+    {
+      "code": "SAI",
+      "number": 55,
+      "name": "Carlos Sainz",
+      "team": "Ferrari / Williams",
+      "teamColor": "#E80020",
+      "stats": {
+        "standing": 5,
+        "points": 290,
+        "wins": 2,
+        "podiums": 7,
+        "poles": 1,
+        "fastestLaps": 1
+      }
+    },
+    {
+      "code": "RUS",
+      "number": 63,
+      "name": "George Russell",
+      "team": "Mercedes-AMG",
+      "teamColor": "#27F4D2",
+      "stats": {
+        "standing": 6,
+        "points": 245,
+        "wins": 2,
+        "podiums": 4,
+        "poles": 4,
+        "fastestLaps": 2
+      }
+    },
+    {
+      "code": "HAM",
+      "number": 44,
+      "name": "Lewis Hamilton",
+      "team": "Mercedes / Ferrari",
+      "teamColor": "#27F4D2",
+      "stats": {
+        "standing": 7,
+        "points": 223,
+        "wins": 2,
+        "podiums": 5,
+        "poles": 0,
+        "fastestLaps": 2
+      }
+    },
+    {
+      "code": "PER",
+      "number": 11,
+      "name": "Sergio Perez",
+      "team": "Red Bull Racing",
+      "teamColor": "#3671C6",
+      "stats": {
+        "standing": 8,
+        "points": 152,
+        "wins": 0,
+        "podiums": 4,
+        "poles": 0,
+        "fastestLaps": 1
+      }
+    },
+    {
+      "code": "ALO",
+      "number": 14,
+      "name": "Fernando Alonso",
+      "team": "Aston Martin",
+      "teamColor": "#229971",
+      "stats": {
+        "standing": 9,
+        "points": 70,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 2
+      }
+    },
+    {
+      "code": "HUL",
+      "number": 27,
+      "name": "Nico Hülkenberg",
+      "team": "Haas / Sauber",
+      "teamColor": "#B6BABD",
+      "stats": {
+        "standing": 10,
+        "points": 41,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0
+      }
+    },
+    {
+      "code": "TSU",
+      "number": 22,
+      "name": "Yuki Tsunoda",
+      "team": "Visa Cash App RB",
+      "teamColor": "#6692FF",
+      "stats": {
+        "standing": 11,
+        "points": 30,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0
+      }
+    },
+    {
+      "code": "GAS",
+      "number": 10,
+      "name": "Pierre Gasly",
+      "team": "Alpine",
+      "teamColor": "#0093CC",
+      "stats": {
+        "standing": 12,
+        "points": 26,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0,
+        "fastestLaps": 0
+      }
+    },
+    {
+      "code": "STR",
+      "number": 18,
+      "name": "Lance Stroll",
+      "team": "Aston Martin",
+      "teamColor": "#229971",
+      "stats": {
+        "standing": 13,
+        "points": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0
+      }
+    },
+    {
+      "code": "OCO",
+      "number": 31,
+      "name": "Esteban Ocon",
+      "team": "Alpine / Haas",
+      "teamColor": "#0093CC",
+      "stats": {
+        "standing": 14,
+        "points": 23,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0,
+        "fastestLaps": 1
+      }
+    },
+    {
+      "code": "MAG",
+      "number": 20,
+      "name": "Kevin Magnussen",
+      "team": "Haas F1 Team",
+      "teamColor": "#B6BABD",
+      "stats": {
+        "standing": 15,
+        "points": 16,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0
+      }
+    },
+    {
+      "code": "ALB",
+      "number": 23,
+      "name": "Alexander Albon",
+      "team": "Williams",
+      "teamColor": "#64C4FF",
+      "stats": {
+        "standing": 16,
+        "points": 12,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0
+      }
+    },
+    {
+      "code": "RIC",
+      "number": 3,
+      "name": "Daniel Ricciardo",
+      "team": "Visa Cash App RB",
+      "teamColor": "#6692FF",
+      "stats": {
+        "standing": 17,
+        "points": 12,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 1
+      }
+    },
+    {
+      "code": "BEA",
+      "number": 87,
+      "name": "Oliver Bearman",
+      "team": "Haas F1 Team",
+      "teamColor": "#B6BABD",
+      "stats": {
+        "standing": 18,
+        "points": 7,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0
+      }
+    },
+    {
+      "code": "COL",
+      "number": 43,
+      "name": "Franco Colapinto",
+      "team": "Williams",
+      "teamColor": "#64C4FF",
+      "stats": {
+        "standing": 19,
+        "points": 5,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0
+      }
+    },
+    {
+      "code": "LAW",
+      "number": 30,
+      "name": "Liam Lawson",
+      "team": "Visa Cash App RB",
+      "teamColor": "#6692FF",
+      "stats": {
+        "standing": 20,
+        "points": 4,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0
+      }
+    },
+    {
+      "code": "BOT",
+      "number": 77,
+      "name": "Valtteri Bottas",
+      "team": "Kick Sauber",
+      "teamColor": "#52E252",
+      "stats": {
+        "standing": 21,
+        "points": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0
+      }
+    },
+    {
+      "code": "ZHO",
+      "number": 24,
+      "name": "Zhou Guanyu",
+      "team": "Kick Sauber",
+      "teamColor": "#52E252",
+      "stats": {
+        "standing": 22,
+        "points": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0
+      }
+    }
+  ]
+}

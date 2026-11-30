@@ -13,48 +13,31 @@ export const SessionSwitcher: React.FC<SessionSwitcherProps> = ({
   activeSessionKey,
   onSelectSession,
 }) => {
-  const [yearFilter, setYearFilter] = useState<'ALL' | 2024 | 2023>('ALL')
+  const [yearFilter, setYearFilter] = useState<'ALL' | 2026 | 2025 | 2024 | 2023>('ALL')
 
   const filteredSessions =
     yearFilter === 'ALL' ? sessions : sessions.filter((s) => s.year === yearFilter)
+
+  const years: ('ALL' | 2026 | 2025 | 2024 | 2023)[] = ['ALL', 2026, 2025, 2024, 2023]
 
   return (
     <div className="flex flex-wrap items-center gap-2">
       {/* Year Filter Buttons */}
       <div className="flex items-center gap-1 bg-slate-900/80 p-1 rounded-xl border border-sky-500/20 backdrop-blur-md">
-        <button
-          type="button"
-          onClick={() => setYearFilter('ALL')}
-          className={`px-2.5 py-1 text-xs font-bold rounded-lg transition-all cursor-pointer ${
-            yearFilter === 'ALL'
-              ? 'bg-sky-500 text-white shadow-md shadow-sky-500/30'
-              : 'text-slate-400 hover:text-white'
-          }`}
-        >
-          All (46)
-        </button>
-        <button
-          type="button"
-          onClick={() => setYearFilter(2024)}
-          className={`px-2.5 py-1 text-xs font-bold rounded-lg transition-all cursor-pointer ${
-            yearFilter === 2024
-              ? 'bg-sky-500 text-white shadow-md shadow-sky-500/30'
-              : 'text-slate-400 hover:text-white'
-          }`}
-        >
-          2024
-        </button>
-        <button
-          type="button"
-          onClick={() => setYearFilter(2023)}
-          className={`px-2.5 py-1 text-xs font-bold rounded-lg transition-all cursor-pointer ${
-            yearFilter === 2023
-              ? 'bg-sky-500 text-white shadow-md shadow-sky-500/30'
-              : 'text-slate-400 hover:text-white'
-          }`}
-        >
-          2023
-        </button>
+        {years.map((yr) => (
+          <button
+            key={yr}
+            type="button"
+            onClick={() => setYearFilter(yr)}
+            className={`px-2.5 py-1 text-xs font-bold rounded-lg transition-all cursor-pointer ${
+              yearFilter === yr
+                ? 'bg-sky-500 text-white shadow-md shadow-sky-500/30'
+                : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            {yr === 'ALL' ? `All (${sessions.length})` : yr}
+          </button>
+        ))}
       </div>
 
       {/* Race Selector Dropdown */}

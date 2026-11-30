@@ -3,6 +3,7 @@ import type { DriverInfo, SessionData } from '@/domain/types'
 import { compareDriversLaps } from '@/domain/comparisonEngine'
 import { defaultSessionRepository } from '@/services/sessionRepository'
 import { DriverSelector } from '@/components/DriverSelector'
+import { DriverStatsCard } from '@/components/DriverStatsCard'
 import { MetricSummary } from '@/components/MetricSummary'
 import { StintTimeline } from '@/components/StintTimeline'
 import { SectorAnalysis } from '@/components/SectorAnalysis'
@@ -130,6 +131,14 @@ export function App() {
             onSelectDriverA={setDriverA}
             onSelectDriverB={setDriverB}
             onSwapDrivers={handleSwapDrivers}
+          />
+        </section>
+
+        {/* Driver Season Stats (2024 / 2025) */}
+        <section aria-label="Driver Season Stats">
+          <DriverStatsCard
+            driverA={driverA}
+            driverB={driverB}
           />
         </section>
 

@@ -5,12 +5,22 @@ export type DriverCode = string
 export type TyreCompound = 'SOFT' | 'MEDIUM' | 'HARD' | 'INTERMEDIATE' | 'WET' | 'UNKNOWN'
 export type FlagStatus = 'GREEN' | 'YELLOW' | 'SC' | 'VSC' | 'RED'
 
+export interface DriverSeasonStats {
+  points: number
+  wins: number
+  podiums: number
+  poles: number
+  fastestLaps: number
+  standing: number
+}
+
 export interface DriverInfo {
   code: DriverCode
   number: number
   name: string
   team: string
   teamColor: string // hex code, e.g. '#3671C6'
+  stats?: DriverSeasonStats
 }
 
 export interface SectorTimes {
